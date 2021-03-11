@@ -1,5 +1,3 @@
-# Context
-
 Information about main add-on tasks.
 
 ## EPG
