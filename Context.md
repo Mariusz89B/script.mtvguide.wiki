@@ -14,14 +14,14 @@ Choose a channel number.
 
 ### Programme information
 
-`*(Shortcut key [ I ] or [ INFO ])*`
+*`(Shortcut key [ I ] or [ INFO ])`*
 
 Information from EPG about the selected program.
 <br>
 
 ### Extended information
 
-*(Shortcut key [ I ] or [ INFO ])*
+*`(Shortcut key [ I ] or [ INFO ])`*
 
 Extended information from the ExtendedInfo Script plugin for the selected program.
 <br>
@@ -33,7 +33,7 @@ Enables reminder notifications when the program is about to start. Reminders can
 
 ### Record
 
-*(Shortcut key [ CUSTOM ])*
+*`(Shortcut key [ CUSTOM ])`*
 
 Enables recording or downloading of the selected program.
 <br>
@@ -50,7 +50,7 @@ Edit the order and visibility of channels.
 
 ### Lists
 
-*(Shortcut key [ CUSTOM ])*
+*`(Shortcut key [ CUSTOM ])`*
 
 Listings views can be brought up by channel list, now, next, reminders, recordings and search engine.
 <br>
@@ -88,14 +88,14 @@ Exit the m-TVGuide addon.<br><br>
 
 ### Switch stream
 
-*(Shortcut key [ C ] or [ CONTEXT ])*
+*`(Shortcut key [ C ] or [ CONTEXT ])`*
 
 Switch stream by selected priority.
 <br>
 
 ### Programme information
 
-*(Shortcut key [ I ] or [ INFO ])*
+*`(Shortcut key [ I ] or [ INFO ])`*
 
 Information from EPG about the selected program.<br><br>
 
@@ -103,6 +103,6 @@ Information from EPG about the selected program.<br><br>
 
 ### Information
 
-*(Context menu - Options - Gettings started)*
+*`(Context menu - Options - Gettings started)`*
 
 Here you will find more information about the settings of m-TVGuide.
