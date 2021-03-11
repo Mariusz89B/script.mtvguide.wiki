@@ -29,7 +29,7 @@ The password is provided in the premium links section at:
 
 http://mods-kodi.pl/infusions/time_group_panel/premium
 
-*(Premium account required)*.
+*`(Premium account required)`*
 <br>
 
 ### Add-on has assigned channels but playback is not starting
