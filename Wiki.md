@@ -564,7 +564,7 @@ If the M3U entry contains a 'catchup-source' tag, then 'default' type should be 
 > catchup: http://list.tv:8888/325/mono-timeshift_rel-{offset:1}.m3u8?token=secret
 
 
-### Shift *`(SIPTV)`*
+### Shift (SIPTV)
 
 Same as append but will automatically try to find the correct string. Supports only utc time.
 
