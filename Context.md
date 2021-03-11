@@ -99,7 +99,7 @@ Switch stream by selected priority.
 
 Information from EPG about the selected program.<br><br>
 
-## Gettings started
+## Getting started
 
 ### Information
 
