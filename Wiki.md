@@ -7,6 +7,7 @@ First time using m-TVGuide? Use the built in configuration tutorial by enabling 
 
 - Electronic program guide
 
+<br>
 Provide an electronic program guide for m-TVGuide to display all information regarding programs, without it m-TVGuide will not start. The EPG can be obtained by purchasing a premium account on our website:
 
 http://www.mods-kodi.pl/
