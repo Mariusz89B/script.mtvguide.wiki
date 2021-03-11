@@ -256,7 +256,7 @@ If enabled virtual buttons will be shown for mouse or touchpad support.
 Remember the last used favorite list.
 <br>
 
-### Set keys `[RunScript*`($CWD/setkey.py)`*]`
+### Set keys `[RunScript($CWD/setkey.py)]`
 Set key shortcuts for different actions.
 <br>
 
@@ -407,47 +407,47 @@ Select size of displayed current time.<br><br>
 
 ## Database
 
-### Upload kodi log `[RunScript*`($CWD/logUploader.py, primary)`*]`
+### Upload kodi log `[RunScript($CWD/logUploader.py, primary)]`
 
 Uploads your kodi.log file and returns an url you can post to seek help with an add-on issue. Be aware that this log file may contain sensitive information about your system.
 <br>
 
-### Clear all reminders... `[RunScript*`($CWD/notification.py)`*]`
+### Clear all reminders... `[RunScript($CWD/notification.py)]`
 
 Clears all program reminders.
 <br>
 
-### Clear all planed recordings... `[RunScript*`($CWD/cleardb.py, clearRecordings)`*]`
+### Clear all planed recordings... `[RunScript($CWD/cleardb.py, clearRecordings)]`
 
 Clears all program recordings.
 <br>
 
-### Export setings `[RunScript*`($CWD/settingsImportExport.py, Export)`*]`
+### Export setings `[RunScript($CWD/settingsImportExport.py, Export)]`
 
 Export and create backup for add-on settings.
 <br>
 
-### Import setings `[RunScript*`($CWD/settingsImportExport.py, Import)`*]`
+### Import setings `[RunScript($CWD/settingsImportExport.py, Import)]`
 
 Import backuped add-on settings.
 <br>
 
-### Delete custom streams `[RunScript*`($CWD/cleardb.py, clearCustom)`*]`
+### Delete custom streams `[RunScript($CWD/cleardb.py, clearCustom)]`
 
 Delete all streams that have been manually assigned.
 <br>
 
-### Clear database `[RunScript*`($CWD/cleardb.py, clearAll)`*]`
+### Clear database `[RunScript($CWD/cleardb.py, clearAll)]`
 
 Resetting the database will cause losing all settings, might be helpful in case of data have become corrupted.
 <br>
 
-### Delete database file `[RunScript*`($CWD/cleardb.py, deleteDbFile)`*]`
+### Delete database file `[RunScript($CWD/cleardb.py, deleteDbFile)]`
 
 Delete the database file incase you would like to create a new one, might be helpful in case of data have become corrupted.
 <br>
 
-### Delete all settings `[RunScript*`($CWD/cleardb.py, deleteAll)`*]`
+### Delete all settings `[RunScript($CWD/cleardb.py, deleteAll)]`
 
 Permanently delete all add-on settings.<br><br>
 
@@ -515,7 +515,7 @@ Should be enabled if there are channels supporting catchup in your M3U list.<br>
 
 *`(Default, Shift, Xtream Codes, Append, Disabled)`*
 
-If enabled it is assumed that all channels support catchup using the selected mode if they do not have catchup tags. In this case the 'Query format string' and 'Catchup window' number of days will come from the add-on settings if needed. If this option is disabled then an M3U entry must have at least a 'catchup=' tag to enable catchup. The options for how to build the catch URL are: `[Default]` ### Use catchup source as the full catchup URL, if there is no catchup source use Append mode; `[Shift *`(SIPTV)`*]` ### Append the standard SIPTV catchup string to the channel URL; `[Xtream codes]` ### Build an Xtream codes URL from the channel URL.; `[Append]` ### Append the catchup source to the channel URL, if there is no catchup source using the 'Query format string'.<br><br>
+If enabled it is assumed that all channels support catchup using the selected mode if they do not have catchup tags. In this case the 'Query format string' and 'Catchup window' number of days will come from the add-on settings if needed. If this option is disabled then an M3U entry must have at least a 'catchup=' tag to enable catchup. The options for how to build the catch URL are: `[Default]` ### Use catchup source as the full catchup URL, if there is no catchup source use Append mode; `[Shift *`(SIPTV)]` ### Append the standard SIPTV catchup string to the channel URL; `[Xtream codes]` ### Build an Xtream codes URL from the channel URL.; `[Append]` ### Append the catchup source to the channel URL, if there is no catchup source using the 'Query format string'.<br><br>
 
 ## Catchup stream examples
 
@@ -623,7 +623,7 @@ When searching for titles, description will also be included. This is what you w
 
 ## Appearance
 
-### Skin `[RunScript*`($CWD/skins.py, SelectSkin)`*]`
+### Skin `[RunScript($CWD/skins.py, SelectSkin)]`
 
 Select desire add-on skin to change the appearance.
 <br>
@@ -633,7 +633,7 @@ Select desire add-on skin to change the appearance.
 Install font pack for selected add-on skin.
 <br>
 
-### Delete all skins `[RunScript*`($CWD/skins.py, DeleteSkins)`*]`
+### Delete all skins `[RunScript($CWD/skins.py, DeleteSkins)]`
 
 Delete all installed add-on skins.<br><br>
 
