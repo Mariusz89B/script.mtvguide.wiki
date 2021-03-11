@@ -21,7 +21,7 @@ Information about all add-on settings.
 
 ### Credits `[credits]`
 
-Disclaimer and regulations statements.
+Disclaimer and regulations statements.<br><br>
 
 ## TV services
 
