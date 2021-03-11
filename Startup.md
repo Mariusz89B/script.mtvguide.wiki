@@ -23,7 +23,6 @@ Provide a playback service for m-TVGuide to use. Usually you only need to enter 
 ### EPG url link is invalid message
 
 This usually means that the url link to EPG is incorrect, please make sure you provided a correct EPG url link. You can also try to reset the database in settings in case of multiple startup failures.
-
 <br>
 
 ### Password for adult channels 
@@ -33,19 +32,16 @@ The password is provided in the premium links section at:
 http://mods-kodi.pl/infusions/time_group_panel/premium
 
 *(Premium account required)*.
-
 <br>
 
 ### Add-on has assigned channels but playback is not starting
 
 Make sure you provided a playback service for the add-on to use, see the services section above. If the playback service is not working, in first hand please contact the television service provider and make sure that the provided service is operational.
-
 <br>
 
 ### Can't navigate with touch screen
 
 Enable navigation panel for mouse or touch in settings tab.
-
 <br>
 
 ### Other issues
