@@ -14,7 +14,7 @@ Choose a channel number.
 
 ### Programme information
 
-*´(Shortcut key [ I ] or [ INFO ])´*
+`*(Shortcut key [ I ] or [ INFO ])*`
 
 Information from EPG about the selected program.
 <br>
