@@ -46,6 +46,18 @@ M3U resource capable of playing video content.<br><br>
 Enter a display name for M3U resource.
 <br>
 
+### Save playlist to local drive `[playlist_refr]`
+
+*`(Enabled, Disabled)`*
+
+Cache playlist to local drive for faster loading time.
+<br>
+
+### Update playlist (days) `[playlist_refr_days]`
+
+Adjust interval time for playlist update.
+<br> 
+
 ### Source `[playlist_source]`
 
 Select where to find the M3U resource. The options are: `[File path]` ### A path to an M3U file whether it be on the device or the local network, `[Url path]` ### A URL specifying the location of the M3U file.
