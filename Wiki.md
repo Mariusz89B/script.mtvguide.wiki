@@ -32,7 +32,7 @@ The password is provided in the premium links section at:
 
 http://mods-kodi.pl/infusions/time_group_panel/premium
 
-(Premium account required).
+*(Premium account required)*.
 
 <br>
 
@@ -77,7 +77,7 @@ Choose a channel number.
 
 - Programme information
 
-(Shortcut key [ I ] or [ INFO ])
+*(Shortcut key [ I ] or [ INFO ])*
 
 Information from EPG about the selected program.
 
@@ -85,7 +85,7 @@ Information from EPG about the selected program.
 
 - Extended information
 
-(Shortcut key [ I ] or [ INFO ])
+*(Shortcut key [ I ] or [ INFO ])*
 
 Extended information from the ExtendedInfo Script plugin for the selected program.
 
@@ -99,7 +99,7 @@ Enables reminder notifications when the program is about to start. Reminders can
 
 - Record
 
-(Shortcut key [ CUSTOM ])
+*(Shortcut key [ CUSTOM ])*
 
 Enables recording or downloading of the selected program.
 
@@ -119,7 +119,7 @@ Edit the order and visibility of channels.
 
 - Lists
 
-(Shortcut key [ CUSTOM ])
+*(Shortcut key [ CUSTOM ])*
 
 Listings views can be brought up by channel list, now, next, reminders, recordings and search engine.
 
@@ -163,7 +163,7 @@ Exit the m-TVGuide addon.
 
 - Switch stream
 
-(Shortcut key [ C ] or [ CONTEXT ])
+*(Shortcut key [ C ] or [ CONTEXT ])*
 
 Switch stream by selected priority.
 
@@ -171,7 +171,7 @@ Switch stream by selected priority.
 
 - Programme information
 
-(Shortcut key [ I ] or [ INFO ])
+*(Shortcut key [ I ] or [ INFO ])*
 
 Information from EPG about the selected program.
 
@@ -179,7 +179,7 @@ Information from EPG about the selected program.
 
 - Information
 
-(Context menu - Options - Gettings started)
+*(Context menu - Options - Gettings started)*
 
 Here you will find more information about the settings of m-TVGuide.
 
@@ -193,7 +193,7 @@ Information about all settings in m-TVGuide. The code in brackets is either the 
 
 - Configuration tutorial [tutorial]
 
-(Enabled, Disabled)
+*(Enabled, Disabled)*
 
 Enabling this setting will activate a tutorial at startup that will simplify the setup process.
 
@@ -219,7 +219,7 @@ Disclaimer and regulations statements.
 
 - TV service provider [tvservice_enabled]
 
-(Enabled, Disabled)
+*(Enabled, Disabled)*
 
 Television provider service capable of playing video content.
 
@@ -227,7 +227,7 @@ Television provider service capable of playing video content.
 
 - Playlist M3U [playlist_enabled]
 
-(Enabled, Disabled)
+*(Enabled, Disabled)*
 
 M3U resource capable of playing video content.
 
@@ -259,27 +259,27 @@ If location is [File path] this setting must contain a valid path for the add-on
 
 - Stop playback while switching stream [playlist_stop_when_starting]
 
-(Enabled, Disabled)
+*(Enabled, Disabled)*
 Stop playback while switching stream.
 
 <br>
 
 - Prefer HD stream [playlist_high_prio_hd]
 
-(Enabled, Disabled)
+*(Enabled, Disabled)*
 Prefer the highest playback quality.
 
 <br>
 
 - Priority [playlist_priority]
 
-Select priority of playback service with 0 being the lowest and 11 the highest (0-11).
+Select priority of playback service with 0 being the lowest and 11 the highest *(0-11)*.
 
 ## EPG
 
 - Source [source]
 
-(Url, File)
+*(Url, File)*
 
 Select where to find the XMLTV resource. The options are: [File path] - A path to an XMLTV file whether it be on the device or the local network, [Url path] - A URL specifying the location of the XMLTV file.
 
@@ -287,7 +287,7 @@ Select where to find the XMLTV resource. The options are: [File path] - A path t
 
 - Automatically assign streams [AutoUpdateCid]
 
-(Enabled, Disabled)
+*(Enabled, Disabled)*
 
 Add actual streams automatically to each program.
 
@@ -295,7 +295,7 @@ Add actual streams automatically to each program.
 
 - Show only programs with streams assigned [OnlyChannelsWithStream]
 
-(Enabled, Disabled)
+*(Enabled, Disabled)*
 
 Show only assigned streams in the EPG list.
 
@@ -303,7 +303,7 @@ Show only assigned streams in the EPG list.
 
 - Auto detect EPG change [UpdateEPGOnModifiedDate]
 
-(Enabled, Disabled)
+*(Enabled, Disabled)*
 
 If there are any changes to EPG on the server it will automatically be loaded into the add-on, else EPG will be renewed when generated days have been terminated.
 
@@ -311,7 +311,7 @@ If there are any changes to EPG on the server it will automatically be loaded in
 
 - Use fast EPG parser [useCustomParser]
 
-(Enabled, Disabled)
+*(Enabled, Disabled)*
 
 More extended information is being ruled out for faster loading times.
 
@@ -325,7 +325,7 @@ Refresh the time table periodically to actual program.
 
 - Show channel logos [show_logo]
 
-(Enabled, Disabled)
+*(Enabled, Disabled)*
 
 If enabled program logos will be displayed instead of channel names.
 
@@ -333,7 +333,7 @@ If enabled program logos will be displayed instead of channel names.
 
 - Show program thumbnail [show_program_logo]
 
-(Enabled, Disabled)
+*(Enabled, Disabled)*
 If enabled it will display program thumbnails instead of add-on logo.
 
 ## File
@@ -370,7 +370,7 @@ If location is [Url Path] this setting should contain a valid URL.
 
 - Select EPG[showforeignChannels]
 
-(Select)
+*(Select)*
 
 Provide EPG and select basemap region categories.
 
@@ -378,7 +378,7 @@ Provide EPG and select basemap region categories.
 
 - Adult channels [showAdultChannels]
 
-(Enabled, Disabled, password)
+*(Enabled, Disabled, password)*
 
 Show adult content.
 
@@ -386,7 +386,7 @@ Show adult content.
 
 - Vod channels [showVodChannels]
 
-(Enabled, Disabled)
+*(Enabled, Disabled)*
 
 Show video on demand content.
 
@@ -394,13 +394,13 @@ Show video on demand content.
 
 - Timezone UTC [time_zone]
 
-Select local time (Default is set to +01.00).
+Select local time *(Default is set to +01.00)*.
 
 ## Settings
 
 - Enable add-on autostart [autostart_mtvguide]
 
-(Enabled, Disabled)
+*(Enabled, Disabled)*
 
 If enabled add-on will automatically start when Kodi is loaded.
 
@@ -408,7 +408,7 @@ If enabled add-on will automatically start when Kodi is loaded.
 
 - Enable automatic channel playback [autostart_channel]
 
-(Enabled, Disabled)
+*(Enabled, Disabled)*
 
 If enabled channel will automatically start playing on startup.
 
@@ -426,7 +426,7 @@ Start playing selected channel by number.
 
 <br>
 
-- Adjust timebar (min) [timebar_adjust]
+- Adjust timebar *(min)* [timebar_adjust]
 
 Adjust timebar offset.
 
@@ -434,7 +434,7 @@ Adjust timebar offset.
 
 - Show service notification [notifications_enabled]
 
-(Enabled, Disabled)
+*(Enabled, Disabled)*
 
 Recieve important system notifications.
 
@@ -442,20 +442,20 @@ Recieve important system notifications.
 
 - Enable sleep timer [sleep__enabled]
 
-(Enabled, Disabled)
+*(Enabled, Disabled)*
 This setting makes add-on stop any playback if it exceeds a given playback time. If you have that awful habit of leaving the add-on playing live content after you fell asleep this might be for you. It gives extended control over the playback time.
 
 <br>
 
-- Timeout value (min) [sleep_timer]
+- Timeout value *(min)* [sleep_timer]
 
-Put add-on to sleep after selected time (minutes).
+Put add-on to sleep after selected time *(minutes)*.
 
 <br>
 
 - Timeout action [sleep__action]
 
-(Stop playback, Exit Kodi, Hibernate, Shutdown)
+*(Stop playback, Exit Kodi, Hibernate, Shutdown)*
 
 Decide what action the add-on should preform when timeout is set.
 
@@ -463,27 +463,27 @@ Decide what action the add-on should preform when timeout is set.
 
 - Enable navigation panel for mouse or touch [touch_panel]
 
-(Enabled, Disabled)
+*(Enabled, Disabled)*
 If enabled virtual buttons will be shown for mouse or touchpad support.
 
 <br>
 
 - Remember list of favorites [categories_remember]
 
-(Enabled, Disabled)
+*(Enabled, Disabled)*
 
 Remember the last used favorite list.
 
 <br>
 
-- Set keys [RunScript($CWD/setkey.py)]
+- Set keys [RunScript*($CWD/setkey.py)*]
 Set key shortcuts for different actions.
 
 <br>
 
 - Enable channel order by number [channel_shortcut]
 
-(Enabled, Disabled)
+*(Enabled, Disabled)*
 
 If enabled you will be able to select a channel by number and display digits in the EPG.
 
@@ -491,7 +491,7 @@ If enabled you will be able to select a channel by number and display digits in 
 
 - Play on select [channel_shortcut_behaviour]
 
-(Don't play, Play)
+*(Don't play, Play)*
 
 Decide what action to take when entering a number in the EPG.
 
@@ -499,21 +499,21 @@ Decide what action to take when entering a number in the EPG.
 
 - Exit [exit]
 
-(Click twice to exit, Ask on exit)
+*(Click twice to exit, Ask on exit)*
 
 Select exit type for the add-on.
 
 ## Video
 
-- Max service startup time (sec) [max_connection_time]
+- Max service startup time *(sec)* [max_connection_time]
 
-Selected time to startup stream service (seconds).
+Selected time to startup stream service *(seconds)*.
 
 <br>
 
 - Reconnect broken stream [reconnect_stream]
 
-(Enabled, Disabled)
+*(Enabled, Disabled)*
 If enabled this setting will try to reconnect a broken stream.
 
 <br>
@@ -524,21 +524,21 @@ Select the number of tries to reconnect broken stream.
 
 <br>
 
-- Reattempt delay (ms) [reconnect_delay]
+- Reattempt delay *(ms)* [reconnect_delay]
 
-Waiting time for stream to reconnect if first stream is broken (milliseconds).
+Waiting time for stream to reconnect if first stream is broken *(milliseconds)*.
 
 <br>
 
-- Max stream startup time (sec) [max_wait_for_playback]
+- Max stream startup time *(sec)* [max_wait_for_playback]
 
-Maximum waiting time for stream to connect (seconds).
+Maximum waiting time for stream to connect *(seconds)*.
 
 <br>
 
 - Stop playback using navi back button [navi_back_stop_play]
 
-(Enabled, Disabled)
+*(Enabled, Disabled)*
 
 If enabled when a back button is pressed this will stop the playback and return to main screen, else it will work as a picture in picture function.
 
@@ -548,7 +548,7 @@ If enabled when a back button is pressed this will stop the playback and return 
 
 - Enable fullscreen window size animation [start_video_minimalized]
 
-(Enabled, Disabled)
+*(Enabled, Disabled)*
 
 Toggles fullscreen playback for video content. May improve performance on low-end systems.
 
@@ -556,23 +556,23 @@ Toggles fullscreen playback for video content. May improve performance on low-en
 
 - Enable OSD [info_osd]
 
-(Enabled, Disabled)
+*(Enabled, Disabled)*
 
 If enabled this setting will display an on screen display when a playback is started.
 
 <br>
 
-- OSD display time (sec) [osd_time]
+- OSD display time *(sec)* [osd_time]
 
-(Enabled, Disabled)
+*(Enabled, Disabled)*
 
-Time how long the on screen display should be shown (seconds).
+Time how long the on screen display should be shown *(seconds)*.
 
 ## OSD buttons
 
 - OSD on select [VidOSD_on_select]
 
-(Enabled, Disabled)
+*(Enabled, Disabled)*
 
 If enabled this setting will display a OSD when pressing select button, else a information dialog will show up.
 
@@ -580,7 +580,7 @@ If enabled this setting will display a OSD when pressing select button, else a i
 
 - Shows extra buttons on OSD [show_osd_buttons]
 
-(Enabled, Disabled)
+*(Enabled, Disabled)*
 
 If enabled virtual buttons will be shown in the on screen display for easier navigation.
 
@@ -588,7 +588,7 @@ If enabled virtual buttons will be shown in the on screen display for easier nav
 
 - Navigating in OSD previous, next program [key_right_left_show_next]
 
-(Enabled, Disabled)
+*(Enabled, Disabled)*
 
 Ability to navigate channels through out the on screen display.
 
@@ -596,21 +596,21 @@ Ability to navigate channels through out the on screen display.
 
 - Display auto OSD on play [show_osd_on_play]
 
-(Enabled, Disabled)
+*(Enabled, Disabled)*
 
 If enabled on screen display will be shown automatically when playback is started.
 
 <br>
 
-- Auto OSD display time (sec) [osd_on_play_time]
+- Auto OSD display time *(sec)* [osd_on_play_time]
 
-Time how long the automatic on screen display should be shown (seconds).
+Time how long the automatic on screen display should be shown *(seconds)*.
 
 <br>
 
 - Show OSD on stream change [osd_on_stream_change]
 
-(Enabled, Disabled)
+*(Enabled, Disabled)*
 
 If enabled the on screen display will be shown on stream change.
 
@@ -618,14 +618,14 @@ If enabled the on screen display will be shown on stream change.
 
 - Show service name in OSD [show_service_name]
 
-(Enabled, Disabled)
+*(Enabled, Disabled)*
 If enabled a notification about the selected service provider will be displayed on playback startup.
 
 ## Current time during playback
 
 - Display current time during playback [show_time]
 
-(Enabled, Disabled)
+*(Enabled, Disabled)*
 
 Display current time during playback even while OSD is not focused.
 
@@ -633,7 +633,7 @@ Display current time during playback even while OSD is not focused.
 
 - Position [show_time_pos]
 
-(Top left, Top right, Bottom left, Bottom right)
+*(Top left, Top right, Bottom left, Bottom right)*
 Select position on screen where current time should be displayed.
 
 <br>
@@ -644,55 +644,55 @@ Select size of displayed current time.
 
 ## Database
 
-- Upload kodi log [RunScript($CWD/logUploader.py, primary)]
+- Upload kodi log [RunScript*($CWD/logUploader.py, primary)*]
 
 Uploads your kodi.log file and returns an url you can post to seek help with an add-on issue. Be aware that this log file may contain sensitive information about your system.
 
 <br>
 
-- Clear all reminders... [RunScript($CWD/notification.py)]
+- Clear all reminders... [RunScript*($CWD/notification.py)*]
 
 Clears all program reminders.
 
 <br>
 
-- Clear all planed recordings... [RunScript($CWD/cleardb.py, clearRecordings)]
+- Clear all planed recordings... [RunScript*($CWD/cleardb.py, clearRecordings)*]
 
 Clears all program recordings.
 
 <br>
 
-- Export setings [RunScript($CWD/settingsImportExport.py, Export)]
+- Export setings [RunScript*($CWD/settingsImportExport.py, Export)*]
 
 Export and create backup for add-on settings.
 
 <br>
 
-- Import setings [RunScript($CWD/settingsImportExport.py, Import)]
+- Import setings [RunScript*($CWD/settingsImportExport.py, Import)*]
 
 Import backuped add-on settings.
 
 <br>
 
-- Delete custom streams [RunScript($CWD/cleardb.py, clearCustom)]
+- Delete custom streams [RunScript*($CWD/cleardb.py, clearCustom)*]
 
 Delete all streams that have been manually assigned.
 
 <br>
 
-- Clear database [RunScript($CWD/cleardb.py, clearAll)]
+- Clear database [RunScript*($CWD/cleardb.py, clearAll)*]
 
 Resetting the database will cause losing all settings, might be helpful in case of data have become corrupted.
 
 <br>
 
-- Delete database file [RunScript($CWD/cleardb.py, deleteDbFile)]
+- Delete database file [RunScript*($CWD/cleardb.py, deleteDbFile)*]
 
 Delete the database file incase you would like to create a new one, might be helpful in case of data have become corrupted.
 
 <br>
 
-- Delete all settings [RunScript($CWD/cleardb.py, deleteAll)]
+- Delete all settings [RunScript*($CWD/cleardb.py, deleteAll)*]
 
 Permanently delete all add-on settings.
 
@@ -712,14 +712,14 @@ This setting should contain a valid path to your recordings location.
 
 - Use FFMPEG to record RTMP instead of RTMPDUMP [use_only_ffmpeg]
 
-(Enabled, Disabled)
+*(Enabled, Disabled)*
 If enabled FFMPEG software will be used to record Real-Time Messaging Protocol, else RTMPDUMP will apply.
 
 <br>
 
 - Import RTMPDUMP [rtmpdumpExe]
 
-(Select)
+*(Select)*
 
 This setting should contain a valid path to RTMPDUMP software.
 
@@ -727,7 +727,7 @@ This setting should contain a valid path to RTMPDUMP software.
 
 - Import FFMPEG [ffmpegExe]
 
-(Select)
+*(Select)*
 
 This setting should contain a valid path to FFMPEG software.
 
@@ -735,7 +735,7 @@ This setting should contain a valid path to FFMPEG software.
 
 - Stop player when recording is started [record_stop_playback]
 
-(Enabled, Disabled)
+*(Enabled, Disabled)*
 
 If enabled playback will be stopped if a recording is started.
 
@@ -749,7 +749,7 @@ Maximum number of attempts to resume recording.
 
 - Delete watched recordings [ask_to_delete_watched]
 
-(Ask, Auto delete, Do nothing)
+*(Ask, Auto delete, Do nothing)*
 
 If enabled a dialog popup will be prompted asking to delete watched recordings.
 
@@ -757,7 +757,7 @@ If enabled a dialog popup will be prompted asking to delete watched recordings.
 
 - Enable Catchup [archive_support]
 
-(Enabled, Disabled)
+*(Enabled, Disabled)*
 
 Should be enabled if there are channels supporting catchup in your M3U list.
 
@@ -765,9 +765,9 @@ Should be enabled if there are channels supporting catchup in your M3U list.
 
 - Catchup type [archive_type]
 
-(Default, Shift, Xtream Codes, Append, Disabled)
+*(Default, Shift, Xtream Codes, Append, Disabled)*
 
-If enabled it is assumed that all channels support catchup using the selected mode if they do not have catchup tags. In this case the 'Query format string' and 'Catchup window' number of days will come from the add-on settings if needed. If this option is disabled then an M3U entry must have at least a 'catchup=' tag to enable catchup. The options for how to build the catch URL are: [Default] - Use catchup source as the full catchup URL, if there is no catchup source use Append mode; [Shift (SIPTV)] - Append the standard SIPTV catchup string to the channel URL; [Xtream codes] - Build an Xtream codes URL from the channel URL.; [Append] - Append the catchup source to the channel URL, if there is no catchup source using the 'Query format string'.
+If enabled it is assumed that all channels support catchup using the selected mode if they do not have catchup tags. In this case the 'Query format string' and 'Catchup window' number of days will come from the add-on settings if needed. If this option is disabled then an M3U entry must have at least a 'catchup=' tag to enable catchup. The options for how to build the catch URL are: [Default] - Use catchup source as the full catchup URL, if there is no catchup source use Append mode; [Shift *(SIPTV)*] - Append the standard SIPTV catchup string to the channel URL; [Xtream codes] - Build an Xtream codes URL from the channel URL.; [Append] - Append the catchup source to the channel URL, if there is no catchup source using the 'Query format string'.
 
 ## Catchup stream examples
 
@@ -790,7 +790,7 @@ If the M3U entry contains a 'catchup-source' tag, then 'default' type should be 
 > catchup: http://list.tv:8888/325/mono-timeshift_rel-{offset:1}.m3u8?token=secret
 
 
-### Shift (SIPTV)
+### Shift *(SIPTV)*
 
 Same as append but will automatically try to find the correct string. Supports only utc time.
 
@@ -831,7 +831,7 @@ Appends catchup at end of stream string, duration is set automatically by the ad
 
 - Query format string [archive_format]
 
-A query format string (provider dependent) allowing timestamp information to be appended to a URL to denote when to catchup from. E.g. `&cutv={Y}-{m}-{d}T{H}:{M}:{S}`, which allows year, month, day, hour minute and second to be inserted to give: `&cutv=2019-11-26T22:00:32`. If the M3U entry using has a catchup mode of 'default' or 'append' and a 'catchup-source' tag is provided in the M3U entry this setting will be ignored.
+A query format string *(provider dependent)* allowing timestamp information to be appended to a URL to denote when to catchup from. E.g. `&cutv={Y}-{m}-{d}T{H}:{M}:{S}`, which allows year, month, day, hour minute and second to be inserted to give: `&cutv=2019-11-26T22:00:32`. If the M3U entry using has a catchup mode of 'default' or 'append' and a 'catchup-source' tag is provided in the M3U entry this setting will be ignored.
 
 <br>
 
@@ -843,13 +843,13 @@ A number of days into the past in which it is possible to catchup on a programme
 
 - Catchup window days [archive_manual_days]
 
-Overrides auto mode setting and sets the catchup days manually (maximum 30 days).
+Overrides auto mode setting and sets the catchup days manually *(maximum 30 days)*.
 
 <br>
 
 - Catchup only finished programmes [archive_finished_program]
 
-(Enabled, Disabled)
+*(Enabled, Disabled)*
 
 When selected from the EPG the current live programme cannot be watched as catchup until finished.
 
@@ -869,7 +869,7 @@ Select how many previous hours to show in listing views.
 
 - Sort list by time [listing_sort_time]
 
-(Enabled, Disabled)
+*(Enabled, Disabled)*
 
 Default listing views are sorted by time then channel.
 
@@ -881,7 +881,7 @@ When searching for titles, description will also be included. This is what you w
 
 ## Appearance
 
-- Skin [RunScript($CWD/skins.py, SelectSkin)]
+- Skin [RunScript*($CWD/skins.py, SelectSkin)*]
 
 Select desire add-on skin to change the appearance.
 
@@ -893,7 +893,7 @@ Install font pack for selected add-on skin.
 
 <br>
 
-- Delete all skins [RunScript($CWD/skins.py, DeleteSkins)]
+- Delete all skins [RunScript*($CWD/skins.py, DeleteSkins)*]
 
 Delete all installed add-on skins.
 
