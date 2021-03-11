@@ -29,7 +29,7 @@ Disclaimer and regulations statements.<br><br>
 
 *`(Enabled, Disabled)`*
 
-Television provider service capable of playing video content.
+Television provider service capable of playing video content.<br><br>
 
 ## Playlists M3U
 
@@ -37,7 +37,7 @@ Television provider service capable of playing video content.
 
 *`(Enabled, Disabled)`*
 
-M3U resource capable of playing video content.
+M3U resource capable of playing video content.<br><br>
 
 ## Playback settings
 
@@ -75,7 +75,7 @@ Prefer the highest playback quality.
 
 ### Priority `[playlist_priority]`
 
-Select priority of playback service with 0 being the lowest and 11 the highest *`(0-11)`*.
+Select priority of playback service with 0 being the lowest and 11 the highest *`(0-11)`*.<br><br>
 
 ## EPG
 
@@ -83,7 +83,7 @@ Select priority of playback service with 0 being the lowest and 11 the highest *
 
 *`(Url, File)`*
 
-Select where to find the XMLTV resource. The options are: `[File path]` ### A path to an XMLTV file whether it be on the device or the local network, `[Url path]` ### A URL specifying the location of the XMLTV file.
+Select where to find the XMLTV resource. The options are: `[File path]` ### A path to an XMLTV file whether it be on the device or the local network, `[Url path]` ### A URL specifying the location of the XMLTV file.<br><br>
 
 ## EPG
 
@@ -130,7 +130,7 @@ If enabled program logos will be displayed instead of channel names.
 ### Show program thumbnail `[show_program_logo]`
 
 *`(Enabled, Disabled)`*
-If enabled it will display program thumbnails instead of add-on logo.
+If enabled it will display program thumbnails instead of add-on logo.<br><br>
 
 ## File
 
@@ -141,7 +141,7 @@ If location is `[File Path]` this setting should contain a valid path.
 
 ### Search for channel logos in `[xmltv_logo_folder]`
 
-Select a valid path with channel logos, if logos are missing.
+Select a valid path with channel logos, if logos are missing.<br><br>
 
 ## Url
 
@@ -183,7 +183,7 @@ Show video on demand content.
 
 ### Timezone UTC `[time_zone]`
 
-Select local time *`(Default is set to +01.00)`*.
+Select local time `(Default is set to +01.00)`.<br><br>
 
 ## Settings
 
@@ -198,7 +198,7 @@ If enabled add-on will automatically start when Kodi is loaded.
 
 *`(Enabled, Disabled)`*
 
-If enabled channel will automatically start playing on startup.
+If enabled channel will automatically start playing on startup.<br><br>
 
 ## Automatic channel playback
 
@@ -221,7 +221,7 @@ Adjust timebar offset.
 
 *`(Enabled, Disabled)`*
 
-Recieve important system notifications.
+Recieve important system notifications.<br><br>
 
 ## Sleep timer
 
@@ -278,7 +278,7 @@ Decide what action to take when entering a number in the EPG.
 
 *`(Click twice to exit, Ask on exit)`*
 
-Select exit type for the add-on.
+Select exit type for the add-on.<br><br>
 
 ## Video
 
@@ -312,7 +312,7 @@ Maximum waiting time for stream to connect *`(seconds)`*.
 
 *`(Enabled, Disabled)`*
 
-If enabled when a back button is pressed this will stop the playback and return to main screen, else it will work as a picture in picture function.
+If enabled when a back button is pressed this will stop the playback and return to main screen, else it will work as a picture in picture function.<br><br>
 
 ## Fullscreen window size animation
 <br>
@@ -321,7 +321,7 @@ If enabled when a back button is pressed this will stop the playback and return 
 
 *`(Enabled, Disabled)`*
 
-Toggles fullscreen playback for video content. May improve performance on low-end systems.
+Toggles fullscreen playback for video content. May improve performance on low-end systems.<br><br>
 
 ## OSD
 
@@ -336,7 +336,7 @@ If enabled this setting will display an on screen display when a playback is sta
 
 *`(Enabled, Disabled)`*
 
-Time how long the on screen display should be shown *`(seconds)`*.
+Time how long the on screen display should be shown *`(seconds)`*.<br><br>
 
 ## OSD buttons
 
@@ -358,7 +358,7 @@ If enabled virtual buttons will be shown in the on screen display for easier nav
 
 *`(Enabled, Disabled)`*
 
-Ability to navigate channels through out the on screen display.
+Ability to navigate channels through out the on screen display.<br><br>
 
 ## Auto OSD
 
@@ -384,7 +384,7 @@ If enabled the on screen display will be shown on stream change.
 ### Show service name in OSD `[show_service_name]`
 
 *`(Enabled, Disabled)`*
-If enabled a notification about the selected service provider will be displayed on playback startup.
+If enabled a notification about the selected service provider will be displayed on playback startup.<br><br>
 
 ## Current time during playback
 
@@ -403,7 +403,7 @@ Select position on screen where current time should be displayed.
 
 ### Size `[show_time_size]`
 
-Select size of displayed current time.
+Select size of displayed current time.<br><br>
 
 ## Database
 
@@ -449,7 +449,7 @@ Delete the database file incase you would like to create a new one, might be hel
 
 ### Delete all settings `[RunScript*`($CWD/cleardb.py, deleteAll)`*]`
 
-Permanently delete all add-on settings.
+Permanently delete all add-on settings.<br><br>
 
 ## Recording
 
@@ -499,7 +499,7 @@ Maximum number of attempts to resume recording.
 
 *`(Ask, Auto delete, Do nothing)`*
 
-If enabled a dialog popup will be prompted asking to delete watched recordings.
+If enabled a dialog popup will be prompted asking to delete watched recordings.<br><br>
 
 ## Catchup
 
@@ -507,7 +507,7 @@ If enabled a dialog popup will be prompted asking to delete watched recordings.
 
 *`(Enabled, Disabled)`*
 
-Should be enabled if there are channels supporting catchup in your M3U list.
+Should be enabled if there are channels supporting catchup in your M3U list.<br><br>
 
 ## Catchup type
 
@@ -515,7 +515,7 @@ Should be enabled if there are channels supporting catchup in your M3U list.
 
 *`(Default, Shift, Xtream Codes, Append, Disabled)`*
 
-If enabled it is assumed that all channels support catchup using the selected mode if they do not have catchup tags. In this case the 'Query format string' and 'Catchup window' number of days will come from the add-on settings if needed. If this option is disabled then an M3U entry must have at least a 'catchup=' tag to enable catchup. The options for how to build the catch URL are: `[Default]` ### Use catchup source as the full catchup URL, if there is no catchup source use Append mode; `[Shift *`(SIPTV)`*]` ### Append the standard SIPTV catchup string to the channel URL; `[Xtream codes]` ### Build an Xtream codes URL from the channel URL.; `[Append]` ### Append the catchup source to the channel URL, if there is no catchup source using the 'Query format string'.
+If enabled it is assumed that all channels support catchup using the selected mode if they do not have catchup tags. In this case the 'Query format string' and 'Catchup window' number of days will come from the add-on settings if needed. If this option is disabled then an M3U entry must have at least a 'catchup=' tag to enable catchup. The options for how to build the catch URL are: `[Default]` ### Use catchup source as the full catchup URL, if there is no catchup source use Append mode; `[Shift *`(SIPTV)`*]` ### Append the standard SIPTV catchup string to the channel URL; `[Xtream codes]` ### Build an Xtream codes URL from the channel URL.; `[Append]` ### Append the catchup source to the channel URL, if there is no catchup source using the 'Query format string'.<br><br>
 
 ## Catchup stream examples
 
@@ -583,7 +583,7 @@ A query format string *`(provider dependent)`* allowing timestamp information to
 
 ### Catchup window `[archive_reverse_auto]`
 
-A number of days into the past in which it is possible to catchup on a programme. Auto mode will read the 'catchup=' tag in M3U list.
+A number of days into the past in which it is possible to catchup on a programme. Auto mode will read the 'catchup=' tag in M3U list.<br><br>
 
 ## Catchup window manual mode
 
@@ -596,7 +596,7 @@ Overrides auto mode setting and sets the catchup days manually *`(maximum 30 day
 
 *`(Enabled, Disabled)`*
 
-When selected from the EPG the current live programme cannot be watched as catchup until finished.
+When selected from the EPG the current live programme cannot be watched as catchup until finished.<br><br>
 
 ## Lists
 
@@ -619,7 +619,7 @@ Default listing views are sorted by time then channel.
 
 ### Include synopsis in title search `[program_search_plot]`
 
-When searching for titles, description will also be included. This is what you would expect from most online searches.
+When searching for titles, description will also be included. This is what you would expect from most online searches.<br><br>
 
 ## Appearance
 
@@ -635,7 +635,7 @@ Install font pack for selected add-on skin.
 
 ### Delete all skins `[RunScript*`($CWD/skins.py, DeleteSkins)`*]`
 
-Delete all installed add-on skins.
+Delete all installed add-on skins.<br><br>
 
 ## Colours
 
@@ -646,7 +646,7 @@ Select a colour for different category.
 
 ### Default colours `[color]`
 
-Select a colour for default, focus, schedule and recording highlight.
+Select a colour for default, focus, schedule and recording highlight.<br><br>
 
 ## Update
 
