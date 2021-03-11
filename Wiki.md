@@ -4,7 +4,7 @@ Information about all settings in m-TVGuide. The code in brackets is either the 
 
 ## Getting started
 
-### Configuration tutorial [tutorial]
+### Configuration tutorial >[tutorial]
 
 *(Enabled, Disabled)*
 
