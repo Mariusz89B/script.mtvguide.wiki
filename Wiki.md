@@ -250,6 +250,7 @@ Decide what action the add-on should preform when timeout is set.
 ### Enable navigation panel for mouse or touch `[touch_panel]`
 
 *`(Enabled, Disabled)`*
+
 If enabled virtual buttons will be shown for mouse or touchpad support.
 <br>
 
