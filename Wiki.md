@@ -291,7 +291,7 @@ Select exit type for the add-on.<br><br>
 
 *`(sec)`* 
 
-Selected time to startup stream service *`(seconds)`*.
+Selected time to startup stream service in seconds.
 <br>
 
 ### Reconnect broken stream `[reconnect_stream]`
@@ -309,7 +309,7 @@ Select the number of tries to reconnect broken stream.
 
 *`(ms)`*
 
-Waiting time for stream to reconnect if first stream is broken *`(milliseconds)`*.
+Waiting time for stream to reconnect if first stream is broken in milliseconds.
 <br>
 
 ### Max stream startup time `[max_wait_for_playback]`
@@ -384,7 +384,7 @@ If enabled on screen display will be shown automatically when playback is starte
 
 *`(sec)`*
 
-Time how long the automatic on screen display should be shown *`(seconds)`*.
+Time how long the automatic on screen display should be shown in seconds.
 <br>
 
 ### Show OSD on stream change `[osd_on_stream_change]`
@@ -479,6 +479,7 @@ This setting should contain a valid path to your recordings location.
 ### Use FFMPEG to record RTMP instead of RTMPDUMP `[use_only_ffmpeg]`
 
 *`(Enabled, Disabled)`*
+
 If enabled FFMPEG software will be used to record Real-Time Messaging Protocol, else RTMPDUMP will apply.
 <br>
 
@@ -528,7 +529,7 @@ Should be enabled if there are channels supporting catchup in your M3U list.<br>
 
 *`(Default, Shift, Xtream Codes, Append, Disabled)`*
 
-If enabled it is assumed that all channels support catchup using the selected mode if they do not have catchup tags. In this case the 'Query format string' and 'Catchup window' number of days will come from the add-on settings if needed. If this option is disabled then an M3U entry must have at least a 'catchup=' tag to enable catchup. The options for how to build the catch URL are: `[Default]` ### Use catchup source as the full catchup URL, if there is no catchup source use Append mode; `[Shift *`(SIPTV)]` ### Append the standard SIPTV catchup string to the channel URL; `[Xtream codes]` ### Build an Xtream codes URL from the channel URL.; `[Append]` ### Append the catchup source to the channel URL, if there is no catchup source using the 'Query format string'.<br><br>
+If enabled it is assumed that all channels support catchup using the selected mode if they do not have catchup tags. In this case the 'Query format string' and 'Catchup window' number of days will come from the add-on settings if needed. If this option is disabled then an M3U entry must have at least a 'catchup=' tag to enable catchup. The options for how to build the catch URL are: `[Default]` - Use catchup source as the full catchup URL, if there is no catchup source use Append mode; `[Shift (SIPTV)]` - Append the standard SIPTV catchup string to the channel URL; `[Xtream codes]` - Build an Xtream codes URL from the channel URL.; `[Append]` - Append the catchup source to the channel URL, if there is no catchup source using the 'Query format string'.<br><br>
 
 ## Catchup stream examples
 
