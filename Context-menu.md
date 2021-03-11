@@ -119,6 +119,6 @@ Information from EPG about the selected program.
 
 ### Information
 
-*(Context menu ### Options ### Gettings started)*
+*(Context menu - Options - Gettings started)*
 
 Here you will find more information about the settings of m-TVGuide.
