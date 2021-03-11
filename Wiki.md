@@ -369,7 +369,9 @@ Ability to navigate channels through out the on screen display.<br><br>
 If enabled on screen display will be shown automatically when playback is started.
 <br>
 
-### Auto OSD display time *`(sec)`* `[osd_on_play_time]`
+### Auto OSD display time `[osd_on_play_time]`
+
+*`(sec)`*
 
 Time how long the automatic on screen display should be shown *`(seconds)`*.
 <br>
