@@ -12,7 +12,6 @@ Information about main add-on tasks.
 ### Go to channel
 
 Choose a channel number.
-
 <br>
 
 ### Programme information
