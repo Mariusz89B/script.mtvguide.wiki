@@ -84,7 +84,7 @@ Ability to choose streams from favorites or import from different addons.
 
 ### Exit
 
-Exit the m-TVGuide addon.
+Exit the m-TVGuide addon.<br><br>
 
 ## Playing content
 
@@ -100,7 +100,7 @@ Switch stream by selected priority.
 
 *(Shortcut key [ I ] or [ INFO ])*
 
-Information from EPG about the selected program.
+Information from EPG about the selected program.<br><br>
 
 ## Gettings started
 
