@@ -212,7 +212,9 @@ Start playing last seen channel.
 Start playing selected channel by number.
 <br>
 
-### Adjust timebar *`(min)`* `[timebar_adjust]`
+### Adjust timebar `[timebar_adjust]`
+
+*`(min)`* 
 
 Adjust timebar offset.
 <br>
@@ -231,7 +233,9 @@ Recieve important system notifications.<br><br>
 This setting makes add-on stop any playback if it exceeds a given playback time. If you have that awful habit of leaving the add-on playing live content after you fell asleep this might be for you. It gives extended control over the playback time.
 <br>
 
-### Timeout value *`(min)`* `[sleep_timer]`
+### Timeout value `[sleep_timer]`
+
+*`(min)`* 
 
 Put add-on to sleep after selected time *`(minutes)`*.
 <br>
@@ -282,7 +286,9 @@ Select exit type for the add-on.<br><br>
 
 ## Video
 
-### Max service startup time *`(sec)`* `[max_connection_time]`
+### Max service startup time `[max_connection_time]`
+
+*`(sec)`* 
 
 Selected time to startup stream service *`(seconds)`*.
 <br>
@@ -298,14 +304,18 @@ If enabled this setting will try to reconnect a broken stream.
 Select the number of tries to reconnect broken stream.
 <br>
 
-### Reattempt delay *`(ms)`* `[reconnect_delay]`
+### Reattempt delay `[reconnect_delay]`
+
+*`(ms)`*
 
 Waiting time for stream to reconnect if first stream is broken *`(milliseconds)`*.
 <br>
 
-### Max stream startup time *`(sec)`* `[max_wait_for_playback]`
+### Max stream startup time `[max_wait_for_playback]`
 
-Maximum waiting time for stream to connect *`(seconds)`*.
+*`(sec)`*
+
+Maximum waiting time for stream to connect in seconds.
 <br>
 
 ### Stop playback using navi back button `[navi_back_stop_play]`
