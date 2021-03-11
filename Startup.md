@@ -1,6 +1,6 @@
 # Startup
 
-First time using m-TVGuide? Use the built in configuration tutorial by enabling it in the settings tab and then start the add-on, following the tutorial step by step will simplify the setup process.
+First time using m-TVGuide? Use the built in configuration tutorial by enabling it in the settings tab and then start the add-on, following the tutorial step by step will simplify the setup process.<br>
 
 ## EPG
 
@@ -10,13 +10,13 @@ Provide an electronic program guide for m-TVGuide to display all information reg
 
 http://www.mods-kodi.pl/
 
-Url link to the EPG should be entered in EPG section in m-TVGuide settings. m-TVGuide also supports external EPG.
+Url link to the EPG should be entered in EPG section in m-TVGuide settings. m-TVGuide also supports external EPG.<br><br>
 
 ## TV Services
 
 ### Playback service
 
-Provide a playback service for m-TVGuide to use. Usually you only need to enter your username and password to login to the selected service. It is also possible to add a M3U playback list from a source or from a local file. These credentials should be entered in the TV Service or Playlists M3U section in m-TVGuide settings.
+Provide a playback service for m-TVGuide to use. Usually you only need to enter your username and password to login to the selected service. It is also possible to add a M3U playback list from a source or from a local file. These credentials should be entered in the TV Service or Playlists M3U section in m-TVGuide settings.<br><br>
 
 ## FAQ
 
@@ -50,7 +50,7 @@ Enable navigation panel for mouse or touch in settings tab.
 
 ### Other issues
 
-In the database tab select upload kodi log, the log will be sent to a external server and an individual url link will be given. Please provide the given url link to the mods-kodi administration to get help along with an error/bug in m-TVGuide.
+In the database tab select upload kodi log, the log will be sent to a external server and an individual url link will be given. Please provide the given url link to the mods-kodi administration to get help along with an error/bug in m-TVGuide.<br><br>
 
 ## Support
 
