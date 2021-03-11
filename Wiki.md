@@ -25,6 +25,7 @@ Provide a playback service for m-TVGuide to use. Usually you only need to enter 
 This usually means that the url link to EPG is incorrect, please make sure you provided a correct EPG url link. You can also try to reset the database in settings in case of multiple startup failures.
 
 <br>
+
 - Password for adult channels 
 
 The password is provided in the premium links section at:
