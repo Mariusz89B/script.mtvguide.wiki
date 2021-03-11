@@ -5,9 +5,9 @@ Information about main add-on tasks.
 ## EPG
 
 ● Indicates that the program has timeshift and is available for download.
-<br>● Indicates that the program is available for download.
+<br>● Indicates that the program is available for download.<br>
 
-## Context menu<br>
+## Context menu
 
 ### Go to channel
 
