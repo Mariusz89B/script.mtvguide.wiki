@@ -19,7 +19,6 @@ Choose a channel number.
 *(Shortcut key [ I ] or [ INFO ])*
 
 Information from EPG about the selected program.
-
 <br>
 
 ### Extended information
@@ -27,13 +26,11 @@ Information from EPG about the selected program.
 *(Shortcut key [ I ] or [ INFO ])*
 
 Extended information from the ExtendedInfo Script plugin for the selected program.
-
 <br>
 
 ### Remind
 
 Enables reminder notifications when the program is about to start. Reminders can be set for a single program or any occurence of that program name.
-
 <br>
 
 ### Record
@@ -41,19 +38,16 @@ Enables reminder notifications when the program is about to start. Reminders can
 *(Shortcut key [ CUSTOM ])*
 
 Enables recording or downloading of the selected program.
-
 <br>
 
 ### Recordings
 
 Opens the saved recording location.
-
 <br>
 
 ### Channels
 
 Edit the order and visibility of channels.
-
 <br>
 
 ### Lists
@@ -61,37 +55,31 @@ Edit the order and visibility of channels.
 *(Shortcut key [ CUSTOM ])*
 
 Listings views can be brought up by channel list, now, next, reminders, recordings and search engine.
-
 <br>
 
 ### Options
 
 Addon settings.
-
 <br>
 
 ### Favourites
 
 Play favorite channels from other addons.
-
 <br>
 
 ### Add favorites
 
 Create a list of favorite programs that will be displayed in EPG.
-
 <br>
 
 ### Add channel
 
 Add stream to a channel available in EPG.
-
 <br>
 
 ### Remove/Choose stream
 
 Ability to choose streams from favorites or import from different addons.
-
 <br>
 
 ### Exit
