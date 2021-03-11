@@ -4,7 +4,7 @@ Information about all settings in m-TVGuide. The code in brackets is either the 
 
 ### Configuration tutorial `[tutorial]`
 
-*(Enabled, Disabled)*
+`*(Enabled, Disabled)*`
 
 Enabling this setting will activate a tutorial at startup that will simplify the setup process.
 <br>
