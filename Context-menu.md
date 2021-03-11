@@ -93,7 +93,6 @@ Exit the m-TVGuide addon.<br><br>
 *(Shortcut key [ C ] or [ CONTEXT ])*
 
 Switch stream by selected priority.
-
 <br>
 
 ### Programme information
