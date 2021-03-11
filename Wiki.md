@@ -237,7 +237,7 @@ This setting makes add-on stop any playback if it exceeds a given playback time.
 
 *`(min)`* 
 
-Put add-on to sleep after selected time *`(minutes)`*.
+Put add-on to sleep after selected time in minutes.
 <br>
 
 ### Timeout action `[sleep__action]`
