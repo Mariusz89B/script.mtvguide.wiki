@@ -4,7 +4,7 @@ First time using m-TVGuide? Use the built in configuration tutorial by enabling 
 
 ## EPG
 
-<br>- Electronic program guide
+- Electronic program guide
 
 Provide an electronic program guide for m-TVGuide to display all information regarding programs, without it m-TVGuide will not start. The EPG can be obtained by purchasing a premium account on our website:
 
@@ -14,13 +14,13 @@ Url link to the EPG should be entered in EPG section in m-TVGuide settings. m-TV
 
 ## TV Services
 
-<br>- Playback service
+- Playback service
 
 Provide a playback service for m-TVGuide to use. Usually you only need to enter your username and password to login to the selected service. It is also possible to add a M3U playback list from a source or from a local file. These credentials should be entered in the TV Service or Playlists M3U section in m-TVGuide settings.
 
 ## FAQ
 
-<br>- EPG url link is invalid message
+- EPG url link is invalid message
 
 This usually means that the url link to EPG is incorrect, please make sure you provided a correct EPG url link. You can also try to reset the database in settings in case of multiple startup failures.
 
@@ -61,7 +61,7 @@ Information about main add-on tasks.
 
 ## Context menu
 
-<br>- Go to channel
+- Go to channel
 
 Choose a channel number.
 
@@ -127,7 +127,7 @@ Exit the m-TVGuide addon.
 
 ## Playing content
 
-<br>- Switch stream
+- Switch stream
 
 (Shortcut key [ C ] or [ CONTEXT ])
 
@@ -141,7 +141,7 @@ Information from EPG about the selected program.
 
 ## Gettings started
 
-<br>- Information
+- Information
 
 (Context menu - Options - Gettings started)
 
@@ -155,7 +155,7 @@ Information about all settings in m-TVGuide. The code in brackets is either the 
 
 ## Getting started
 
-<br>- Configuration tutorial [tutorial]
+- Configuration tutorial [tutorial]
 
 (Enabled, Disabled)
 
@@ -175,7 +175,7 @@ Disclaimer and regulations statements.
 
 ## TV services
 
-<br>- TV service provider [tvservice_enabled]
+- TV service provider [tvservice_enabled]
 
 (Enabled, Disabled)
 
@@ -183,7 +183,7 @@ Television provider service capable of playing video content.
 
 ## Playlists M3U
 
-<br>- Playlist M3U [playlist_enabled]
+- Playlist M3U [playlist_enabled]
 
 (Enabled, Disabled)
 
@@ -191,7 +191,7 @@ M3U resource capable of playing video content.
 
 ## Playback settings
 
-<br>- Display name [playlist_display_name]
+- Display name [playlist_display_name]
 
 Enter a display name for M3U resource.
 
@@ -223,7 +223,7 @@ Select priority of playback service with 0 being the lowest and 11 the highest (
 
 ## EPG
 
-<br>- Source [source]
+- Source [source]
 
 (Url, File)
 
@@ -231,7 +231,7 @@ Select where to find the XMLTV resource. The options are: [File path] - A path t
 
 ## EPG
 
-<br>- Automatically assign streams [AutoUpdateCid]
+- Automatically assign streams [AutoUpdateCid]
 
 (Enabled, Disabled)
 
@@ -272,7 +272,7 @@ If enabled it will display program thumbnails instead of add-on logo.
 
 ## File
 
-<br>- XMLTV file [xmltv_file]
+- XMLTV file [xmltv_file]
 
 If location is [File Path] this setting should contain a valid path.
 
@@ -282,7 +282,7 @@ Select a valid path with channel logos, if logos are missing.
 
 ## Url
 
-<br>- Main [m-TVGuide]
+- Main [m-TVGuide]
 
 If location is [Url Path] this setting should contain a valid URL.
 
@@ -318,7 +318,7 @@ Select local time (Default is set to +01.00).
 
 ## Settings
 
-<br>- Enable add-on autostart [autostart_mtvguide]
+- Enable add-on autostart [autostart_mtvguide]
 
 (Enabled, Disabled)
 
@@ -332,7 +332,7 @@ If enabled channel will automatically start playing on startup.
 
 ## Automatic channel playback
 
-<br>- Last seen channel [autostart_channel_last]
+- Last seen channel [autostart_channel_last]
 
 Start playing last seen channel.
 
@@ -352,7 +352,7 @@ Recieve important system notifications.
 
 ## Sleep timer
 
-<br>- Enable sleep timer [sleep__enabled]
+- Enable sleep timer [sleep__enabled]
 
 (Enabled, Disabled)
 This setting makes add-on stop any playback if it exceeds a given playback time. If you have that awful habit of leaving the add-on playing live content after you fell asleep this might be for you. It gives extended control over the playback time.
@@ -401,7 +401,7 @@ Select exit type for the add-on.
 
 ## Video
 
-<br>- Max service startup time (sec) [max_connection_time]
+- Max service startup time (sec) [max_connection_time]
 
 Selected time to startup stream service (seconds).
 
@@ -438,7 +438,7 @@ Toggles fullscreen playback for video content. May improve performance on low-en
 
 ## OSD
 
-<br>- Enable OSD [info_osd]
+- Enable OSD [info_osd]
 
 (Enabled, Disabled)
 
@@ -452,7 +452,7 @@ Time how long the on screen display should be shown (seconds).
 
 ## OSD buttons
 
-<br>- OSD on select [VidOSD_on_select]
+- OSD on select [VidOSD_on_select]
 
 (Enabled, Disabled)
 
@@ -472,7 +472,7 @@ Ability to navigate channels through out the on screen display.
 
 ## Auto OSD
 
-<br>- Display auto OSD on play [show_osd_on_play]
+- Display auto OSD on play [show_osd_on_play]
 
 (Enabled, Disabled)
 
@@ -495,7 +495,7 @@ If enabled a notification about the selected service provider will be displayed 
 
 ## Current time during playback
 
-<br>- Display current time during playback [show_time]
+- Display current time during playback [show_time]
 
 (Enabled, Disabled)
 
@@ -512,7 +512,7 @@ Select size of displayed current time.
 
 ## Database
 
-<br>- Upload kodi log [RunScript($CWD/logUploader.py, primary)]
+- Upload kodi log [RunScript($CWD/logUploader.py, primary)]
 
 Uploads your kodi.log file and returns an url you can post to seek help with an add-on issue. Be aware that this log file may contain sensitive information about your system.
 
@@ -550,7 +550,7 @@ Permanently delete all add-on settings.
 
 ## Recording
 
-<br>- Install recording applications [download_record_app]
+- Install recording applications [download_record_app]
 
 Install necessary applications in order to record playback.
 
@@ -593,7 +593,7 @@ If enabled a dialog popup will be prompted asking to delete watched recordings.
 
 ## Catchup
 
-<br>- Enable Catchup [archive_support]
+- Enable Catchup [archive_support]
 
 (Enabled, Disabled)
 
@@ -601,7 +601,7 @@ Should be enabled if there are channels supporting catchup in your M3U list.
 
 ## Catchup type
 
-<br>- Catchup type [archive_type]
+- Catchup type [archive_type]
 
 (Default, Shift, Xtream Codes, Append, Disabled)
 
@@ -609,7 +609,7 @@ If enabled it is assumed that all channels support catchup using the selected mo
 
 ## Catchup stream examples
 
-<br>- Example stream and catchup URLs
+- Example stream and catchup URLs
 
 If the M3U entry contains a 'catchup-source' tag, then 'default' type should be selected as the catchup will process using a standard format. 
 
@@ -675,7 +675,7 @@ A number of days into the past in which it is possible to catchup on a programme
 
 ## Catchup window manual mode
 
-<br>- Catchup window days [archive_manual_days]
+- Catchup window days [archive_manual_days]
 
 Overrides auto mode setting and sets the catchup days manually (maximum 30 days).
 
@@ -687,7 +687,7 @@ When selected from the EPG the current live programme cannot be watched as catch
 
 ## Lists
 
-<br>- List future days [listing_days]
+- List future days [listing_days]
 
 Select how many future days to show in listing views.
 
@@ -707,7 +707,7 @@ When searching for titles, description will also be included. This is what you w
 
 ## Appearance
 
-<br>- Skin [RunScript($CWD/skins.py, SelectSkin)]
+- Skin [RunScript($CWD/skins.py, SelectSkin)]
 
 Select desire add-on skin to change the appearance.
 
@@ -719,9 +719,9 @@ Install font pack for selected add-on skin.
 
 Delete all installed add-on skins.
 
-Colours
+## Colours
 
-<br>- Category colours [color]
+- Category colours [color]
 
 Select a colour for different category.
 
@@ -731,6 +731,6 @@ Select a colour for default, focus, schedule and recording highlight.
 
 ## Update
 
-<br>- Update now [UpdateAddonRepos]
+- Update now [UpdateAddonRepos]
 
 Install latest available add-on update from the mods-kodi repository.
