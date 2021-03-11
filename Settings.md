@@ -64,6 +64,7 @@ Information about main add-on tasks.
 ## Context menu
 
 - Go to channel
+
 Choose a channel number.
 
 - Programme information
