@@ -6,7 +6,6 @@ Our repository with official releases available for download on following link:
 ## m-TVGuide
 
 We created this project in 2013 trying to provide people with an even greater experiance watching TV. The project consisted in the modification of the TV-Guide plugin which was created by Twinther.<br><br>
-
 m-TVGuide grew among the public being one of the most popular television guides for Kodi. We are continuing our work on improving the smallest details of our plugin and we hope that you will enjoy it as much as we do. Thank you for your support.<br><br>Visit us on Facebook<br>https://www.facebook.com/modskodi/
 
 <br>
