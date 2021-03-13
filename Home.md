@@ -3,6 +3,17 @@
 Our repository with official releases available for download on following link:
 <br>[Download mods-kodi repository](http://64.79.96.137/repository.mods-kodi/repository.mods-kodi-1.0.0.zip)
 
+## Features
+
+- Easy setup
+- Electronic program guide (EPG)
+- Playlist M3U support
+- Multiple TV services
+- Recording
+- Catchup / Timeshift function
+- Fullscreen background video while in epg mode
+- Personal categories
+
 ## m-TVGuide
 
 We created this project in 2013 trying to provide people with an even greater experiance watching TV. The project consisted in the modification of the TV-Guide plugin which was created by Twinther.<br><br>
