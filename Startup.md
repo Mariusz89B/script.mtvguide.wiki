@@ -8,7 +8,7 @@ Provide an electronic program guide for m-TVGuide to display all information reg
 
 m-TVGuide supports all types of xmltv EPG.
 
-An EPG can be obtained by purchasing a premium account on our website:
+We are offering EPG that can be obtained by purchasing a premium account on our website:
 
 http://www.mods-kodi.pl/
 
