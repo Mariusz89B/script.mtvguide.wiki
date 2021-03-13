@@ -7,7 +7,7 @@ Our repository with official releases available for download on following link:
 
 - Easy setup
 - Electronic program guide (EPG)
-- Built-in Addon browser. Use any stream from any addon for any channel
+- Built-in Addon browser. Use any stream from addons for any channel
 - Playlist M3U support
 - Multiple TV services
 - Scheduling
