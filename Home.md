@@ -12,7 +12,7 @@ Our repository with official releases available for download on following link:
 - Recording
 - Catchup / Timeshift function
 - Fullscreen background video while in epg mode
-- Personal categories
+- Distinctive categories
 
 ## m-TVGuide
 
