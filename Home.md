@@ -10,7 +10,7 @@ Our repository with official releases available for download on following link:
 - Playlist M3U support
 - Multiple TV services
 - Recording
-- Catchup / Timeshift function
+- Catchup / Timeshift
 - Fullscreen background video while in epg mode
 - Distinctive categories
 
