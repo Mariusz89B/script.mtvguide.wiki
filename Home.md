@@ -10,6 +10,7 @@ Our repository with official releases available for download on following link:
 - Built-in Addon browser. Use any stream from any addon for any channel
 - Playlist M3U support
 - Multiple TV services
+- Scheduling
 - Recording
 - Catchup / Timeshift
 - Fullscreen background video while in epg mode
