@@ -103,6 +103,6 @@ Information from EPG about the selected program.<br><br>
 
 ### Information
 
-*`(Context menu - Options - Gettings started)`*
+*`(Context menu - Options - Getting started)`*
 
 Here you will find more information about the m-TVGuide settings.
