@@ -5,6 +5,7 @@ First time using m-TVGuide? Use the built in configuration tutorial by enabling 
 ### Electronic program guide
 
 Provide an electronic program guide for m-TVGuide to display all information regarding programs, without it m-TVGuide will not start.<br> 
+
 m-TVGuide supports all types of xmltv EPG.
 
 An EPG can be obtained by purchasing a premium account on our website:
