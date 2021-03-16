@@ -60,7 +60,7 @@ Adjust interval time for playlist update.
 
 ### Source `[playlist_source]`
 
-Select where to find the M3U resource. The options are: `[File path]` ### A path to an M3U file whether it be on the device or the local network, `[Url path]` ### A URL specifying the location of the M3U file.
+Select where to find the M3U resource. The options are: `[File path]` - A path to an M3U file whether it be on the device or the local network, `[Url path]` - A URL specifying the location of the M3U file.
 <br>
 
 ### Url `[playlist_url]`
