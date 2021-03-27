@@ -10,6 +10,7 @@ Our repository with official releases available for download on following link:
 - Built-in Addon browser. Use any stream from addons for any channel
 - Playlist M3U support
 - Multiple TV services
+- Capable of playing DRM protected streams
 - Scheduling
 - Recording
 - Catchup / Timeshift
