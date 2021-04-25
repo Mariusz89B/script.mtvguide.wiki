@@ -206,6 +206,13 @@ Select local time `(Default is set to +01.00)`.<br><br>
 If enabled add-on will automatically start when Kodi is loaded.
 <br>
 
+### Enable background services `[background_services]`
+
+*`(Enabled, Disabled)`*
+
+If enabled add-on will continue to run play and record services upon exit.
+<br>
+
 ### Enable automatic channel playback `[autostart_channel]`
 
 *`(Enabled, Disabled)`*
@@ -626,14 +633,14 @@ When selected from the EPG the current live programme cannot be watched as catch
 
 ## Lists
 
+### List previous days `[listing_pre_days]`
+
+Select how many previous days to show in listing views.
+<br>
+
 ### List future days `[listing_days]`
 
 Select how many future days to show in listing views.
-<br>
-
-### List previous hours `[listing_hours]`
-
-Select how many previous hours to show in listing views.
 <br>
 
 ### Sort list by time `[listing_sort_time]`
