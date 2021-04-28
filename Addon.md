@@ -75,7 +75,7 @@ Create a list of favorite programs that will be displayed in EPG.
 Add channel to list in EPG.
 <br>
 
-### Remove channel
+### Remove added channel
 
 Remove added channel in EPG list.
 <br>
