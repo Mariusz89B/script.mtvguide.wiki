@@ -24,6 +24,6 @@ m-TVGuide grew among the public being one of the most popular television guides 
 
 <br>
 
-![]([img]https://i.imgur.com/ipTGRvj.jpg[/img])
+![](https://i.imgur.com/ipTGRvj.jpg)
 
 Copyright mods-kodi.pl © 2013 - 2021
