@@ -1,7 +1,7 @@
 ## Repository
 
 Our repository with official releases available for download on following link:
-<br>[Download mods-kodi repository](http://64.79.96.137/repository.mods-kodi/repository.mods-kodi-1.0.0.zip)
+<br>[Download mods-kodi repository](https://github.com/Mariusz89B/mods-kodi/raw/master/repository.mods-kodi/repository.mods-kodi-1.0.1.zip)
 
 ## Features
 
