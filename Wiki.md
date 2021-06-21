@@ -124,7 +124,7 @@ If there are any changes to EPG on the server it will automatically be loaded in
 
 *`(Enabled, Disabled)`*
 
-If enabled channels from basemap are matched with both channel id and display name tag in EPG, as default only channel id tag is used.
+If enabled channels from basemap are matched with both 'channel id' and 'display name' tag in EPG, as default only 'channel id' tag is used.
 <br>
 
 ### Use fast EPG parser `[useCustomParser]`
