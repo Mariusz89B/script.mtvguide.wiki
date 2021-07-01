@@ -2,7 +2,7 @@ Information about main add-on tasks.
 
 ## EPG
 
-🟢 - Indicates that the program has timeshift and is available for download.<br>
+🟢 - Indicates that the program has catchup / timeshift and is available for download.<br>
 <br>
 
 ## Context menu
