@@ -120,6 +120,13 @@ Show only assigned streams in the EPG list.
 If there are any changes to EPG on the server it will automatically be loaded into the add-on, else EPG will be renewed when generated days have been terminated.
 <br>
 
+### Enable only channels in pre-defined groups `[show_group_channels]`
+
+*`(Enabled, Disabled)`*
+
+If enabled only channels in pre-defined groups are displayed in the EPG list, might reduce loading time.
+<br>
+
 ### Enable detection of alternative channel names `[epg_display_name]`
 
 *`(Enabled, Disabled)`*
