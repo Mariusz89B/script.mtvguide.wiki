@@ -120,6 +120,13 @@ Show only assigned streams in the EPG list.
 If there are any changes to EPG on the server it will automatically be loaded into the add-on, else EPG will be renewed when generated days have been terminated.
 <br>
 
+### Enable detection of alternative channel names `[epg_display_name]`
+
+*`(Enabled, Disabled)`*
+
+If enabled channels from basemap are matched with both 'channel id' and 'display name' tag in EPG, as default only 'channel id' tag is used.
+<br>
+
 ### Enable only channels in pre-defined groups `[show_group_channels]`
 
 *`(Enabled, Disabled)`*
@@ -127,11 +134,9 @@ If there are any changes to EPG on the server it will automatically be loaded in
 If enabled only channels in pre-defined groups are displayed in the EPG list, might reduce loading time.
 <br>
 
-### Enable detection of alternative channel names `[epg_display_name]`
+### Append fixed country code for all channels `[append_country_code]`
 
-*`(Enabled, Disabled)`*
-
-If enabled channels from basemap are matched with both 'channel id' and 'display name' tag in EPG, as default only 'channel id' tag is used.
+Append a country code for all channels, this will add a fixed string to the end of the channel name.
 <br>
 
 ### Use fast EPG parser `[useCustomParser]`
