@@ -127,16 +127,16 @@ If there are any changes to EPG on the server it will automatically be loaded in
 If enabled channels from basemap are matched with both 'channel id' and 'display name' tag in EPG, as default only 'channel id' tag is used.
 <br>
 
+### Append fixed country code for all channels `[append_country_code]`
+
+Append a country code for all channels, this will add a fixed string to the end of the channel name.
+<br>
+
 ### Enable only channels in pre-defined groups `[show_group_channels]`
 
 *`(Enabled, Disabled)`*
 
 If enabled only channels in pre-defined groups are displayed in the EPG list, might reduce loading time.
-<br>
-
-### Append fixed country code for all channels `[append_country_code]`
-
-Append a country code for all channels, this will add a fixed string to the end of the channel name.
 <br>
 
 ### Use fast EPG parser `[useCustomParser]`
