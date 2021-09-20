@@ -74,7 +74,6 @@ Create a list of favorite programs that will be displayed in EPG.
 
 Ability to choose streams from favorites or import from different addons.
 <br>
-<br>
 
 ### Exit
 
