@@ -125,7 +125,7 @@ Here you will find more information about the m-TVGuide settings.
 **Exit**<br>
 *`(Escape, back if not playing or Exit On Back setting)`*
 
-**Return to EPG window**<br>
+**Return to EPG window (while playing)**<br>
 *`(Back if playing)`*
 
 **Return to TV window**<br>
