@@ -2,12 +2,6 @@
 
 ## EPG window
 
-**Exit**<br>
-*`(Shortcut key [ ESC ] or [ BACK ])`*
-
-**Return to TV window**<br>
-*`(Shortcut key [ C ] or [ CONTEXT ])`*
-
 **Movement**<br>
 *`(Shortcut key [ UP ], [ DOWN ], [ LEFT ], [ RIGHT ], [ PG UP ], [ PG DOWN ])`*
 
@@ -19,6 +13,12 @@
 
 **Programme information**<br>
 *`(Shortcut key [ I ] or [ INFO ])`*
+
+**Exit**<br>
+*`(Shortcut key [ ESC ] or [ BACK ])`*
+
+**Return to TV window**<br>
+*`(Shortcut key [ C ] or [ CONTEXT ])`*
 
 ## TV window
 
