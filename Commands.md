@@ -3,65 +3,65 @@
 ## EPG window
 
 **Exit**<br>
-*`(Escape, back if not playing or Exit On Back setting)`*
+*`(Shortcut key [ ESC ] or [ BACK ])`*
 
 **Return to TV window**<br>
-*`(C, context)`*
+*`(Shortcut key [ C ] or [ CONTEXT ])`*
 
 **Navigation**<br>
-*`(Up, down, left, right, page up, page down)`*
+*`(Shortcut key [ UP ], [ DOWN ], [ LEFT ], [ RIGHT ], [ PG UP ], [ PG DOWN ])`*
 
 **Play channel**<br>
-*`(Select, enter, ok)`*
+*`(Shortcut key [ ENTER ] or [ OK ])`*
 
 **Context menu**<br>
-*`(C, context, select longpress)`*
+*`(Shortcut key [ C ] or [ CONTEXT ])`*
 
 **Programme information**<br>
-*`(I, info)`*
+*`(Shortcut key [ I ] or [ INFO ])`*
 
 ## TV window
 
 **Return to EPG window and stop playback**<br>
-*`(Escape)`*
+*`(Shortcut key [ ESC ] or [ BACK ])`*
 
 **Return to EPG window**<br>
-*`(Back)`*
+*`(Shortcut key [ BACK ])`*
 
 **Show OSD**<br>
-*`(I, info)`*
+*`(Shortcut key [ I ] or [ INFO ])`*
 
 **Change to next / prev channel**<br>
-*`(Page up, page down)`*
+*`(Shortcut key [ PG UP ], [ PG DOWN ])`*
 
 **Show listing view**<br>
-*`(Custom key)`*
+*`(Shortcut key [ CUSTOM ])`*
 
 **Change to last channel**<br>
-*`(Custom key)`*
+*`(Shortcut key [ CUSTOM ])`*
 
 ## OSD window
 
 **Close OSD window**<br>
-*`(Back, escape)`*
+*`(Shortcut key [ ESC ] or [ BACK ])`*
 
 **Next / prev channel**<br>
-*`(Up, down)`*
+*`(Shortcut key [ UP ], [ DOWN ])`*
 
 **Next / prev program**<br>
-*`(Left, right)`*
+*`(Shortcut key [ LEFT ], [ RIGHT ])`*
 
 **Change channel**<br>
-*`(Select, enter, ok)`*
+*`(Shortcut key [ ENTER ] or [ OK ])`*
 
 **Change to next / prev channel**<br>
-*`(Page up, page down)`*
+*`(Shortcut key [ PG UP ], [ PG DOWN ])`*
 
 **Show listing view**<br>
-*`(Custom key)`*
+*`(Shortcut key [ CUSTOM ])`*
 
 **Change to last channel**<br>
-*`(Custom key)`*
+*`(Shortcut key [ CUSTOM ])`*
 
 ## Listing view
 
