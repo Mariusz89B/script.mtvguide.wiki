@@ -127,3 +127,6 @@ Here you will find more information about the m-TVGuide settings.
 
 **Return to TV window**<br>
 *`(Back if playing)`*
+
+**Navigation**<br>
+*`(Up, down, left, right, page up, page down)`*
