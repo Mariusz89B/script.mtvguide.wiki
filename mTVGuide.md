@@ -65,11 +65,6 @@ Addon settings.
 Play favorite channels from other addons.
 <br>
 
-### Add favorites
-
-Create a list of favorite programs that will be displayed in EPG.
-<br>
-
 ### Remove/Choose stream
 
 Ability to choose streams from favorites or import from different addons.
@@ -80,6 +75,11 @@ Ability to choose streams from favorites or import from different addons.
 Exit the m-TVGuide addon.<br><br>
 
 ## Side menu
+
+### Add favorite group
+
+Create a list of favorite programs that will be displayed in EPG.
+<br>
 
 ### Add channel
 
