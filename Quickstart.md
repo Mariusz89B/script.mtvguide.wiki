@@ -120,6 +120,7 @@ Information from EPG about the selected program.<br><br>
 
 Here you will find more information about the m-TVGuide settings.
 
+
 ## Commands
 
 ### EPG window
@@ -184,3 +185,11 @@ Here you will find more information about the m-TVGuide settings.
 
 **Change to last channel**<br>
 *`(Custom key)`*
+
+### Listing view
+
+#### Now window
+
+#### Next window
+
+#### Listing window
