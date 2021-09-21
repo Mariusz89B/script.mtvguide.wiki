@@ -122,5 +122,8 @@ Here you will find more information about the m-TVGuide settings.
 
 ## Commands
 
-**Exit** *`(Escape, back if not playing or Exit On Back setting)`*<br>
-**Return to TV window** *`(Back if playing)`*
+### Exit
+*`(Escape, back if not playing or Exit On Back setting)`*
+
+### Return to TV window
+*`(Back if playing)`*
