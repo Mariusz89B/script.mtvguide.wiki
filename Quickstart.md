@@ -130,3 +130,12 @@ Here you will find more information about the m-TVGuide settings.
 
 **Navigation**<br>
 *`(Up, down, left, right, page up, page down)`*
+
+**Play channel**<br>
+*`(Select, enter, ok)`*
+
+**Context menu**<br>
+*`(C, context)`*
+
+**Programme information**<br>
+*`(I, info)`*
