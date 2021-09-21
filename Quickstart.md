@@ -142,13 +142,19 @@ Here you will find more information about the m-TVGuide settings.
 **Programme information**<br>
 *`(I, info)`*
 
-### TV Window
+### TV window
+
+**Return to EPG window and stop playback**<br>
+*`(Escape)`*
 
 **Return to EPG window**<br>
-*`(Back, escape)`*
+*`(Back)`*
 
 **Show OSD**<br>
 *`(I, info)`*
+
+**Change to next/prev channel**<br>
+*`(Page up, page down)`*
 
 **Show listing view**<br>
 *`(Custom key)`*
@@ -156,5 +162,31 @@ Here you will find more information about the m-TVGuide settings.
 **Change to last channel**<br>
 *`(Custom key)`*
 
+### OSD window
+
+**Return to EPG window and stop playback (while OSD not visible)**<br>
+*`(Escape)`*
+
+**Return to EPG window (while OSD not visible)**<br>
+*`(Back)`*
+
+**Close OSD window**<br>
+*`(Back, escape)`*
+
+**Next/prev channel**<br>
+*`(Up, down)`*
+
+**Next/prev program**<br>
+*`(Left, right)`*
+
+**Change chaneel**<br>
+*`(Select, enter, ok)`*
+
 **Change to next/prev channel**<br>
 *`(Page up, page down)`*
+
+**Show listing view**<br>
+*`(Custom key)`*
+
+**Change to last channel**<br>
+*`(Custom key)`*
