@@ -122,11 +122,10 @@ Here you will find more information about the m-TVGuide settings.
 
 ## Commands
 
+### EPG window
+
 **Exit**<br>
 *`(Escape, back if not playing or Exit On Back setting)`*
-
-**Return to EPG window (while playing)**<br>
-*`(Back if playing)`*
 
 **Return to TV window**<br>
 *`(C, context)`*
@@ -142,3 +141,20 @@ Here you will find more information about the m-TVGuide settings.
 
 **Programme information**<br>
 *`(I, info)`*
+
+### TV Window
+
+**Return to EPG window**<br>
+*`(Back, escape)`*
+
+**Show OSD**<br>
+*`(I, info)`*
+
+**Show listing view**<br>
+*`(Custom key)`*
+
+**Change to last channel**<br>
+*`(Custom key)`*
+
+**Change to next/prev channel**<br>
+*`(Page up, page down)`*
