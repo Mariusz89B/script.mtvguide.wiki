@@ -23,7 +23,7 @@
 ## TV window
 
 **Return to EPG window and stop playback**<br>
-*`(Shortcut key [ ESC ] or [ BACK ])`*
+*`(Shortcut key [ ESC ] or [ BACK x2 ])`*
 
 **Return to EPG window**<br>
 *`(Shortcut key [ BACK ])`*
