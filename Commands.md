@@ -63,6 +63,10 @@
 **Change to last channel**<br>
 *`(Shortcut key [ CUSTOM ])`*
 
+## PVR channel manager
+
+### 
+
 ## Listing view
 
 ### Now window
