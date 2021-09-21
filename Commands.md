@@ -1,6 +1,6 @@
 # Commands
 
-### EPG window
+## EPG window
 
 **Exit**<br>
 *`(Escape, back if not playing or Exit On Back setting)`*
@@ -20,7 +20,7 @@
 **Programme information**<br>
 *`(I, info)`*
 
-### TV window
+## TV window
 
 **Return to EPG window and stop playback**<br>
 *`(Escape)`*
@@ -40,7 +40,7 @@
 **Change to last channel**<br>
 *`(Custom key)`*
 
-### OSD window
+## OSD window
 
 **Close OSD window**<br>
 *`(Back, escape)`*
@@ -63,10 +63,10 @@
 **Change to last channel**<br>
 *`(Custom key)`*
 
-### Listing view
+## Listing view
 
-#### Now window
+### Now window
 
-#### Next window
+### Next window
 
-#### Listing window
+### Listing window
