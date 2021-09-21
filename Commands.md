@@ -1,5 +1,7 @@
 # Commands
 
+Default keyboard and remote commands.
+
 ## EPG window
 
 **Movement**<br>
