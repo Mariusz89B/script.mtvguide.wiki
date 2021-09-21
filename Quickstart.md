@@ -137,7 +137,7 @@ Here you will find more information about the m-TVGuide settings.
 *`(Select, enter, ok)`*
 
 **Context menu**<br>
-*`(C, context)`*
+*`(C, context, select longpress)`*
 
 **Programme information**<br>
 *`(I, info)`*
