@@ -1,6 +1,6 @@
 Information about main add-on tasks.
 
-## EPG
+# EPG
 
 🟢 - Indicates that the program has catchup / timeshift or is available for download.<br>
 <br>
@@ -121,7 +121,7 @@ Information from EPG about the selected program.<br><br>
 Here you will find more information about the m-TVGuide settings.
 
 
-## Commands
+# Commands
 
 ### EPG window
 
