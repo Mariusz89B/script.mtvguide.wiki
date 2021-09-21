@@ -119,3 +119,8 @@ Information from EPG about the selected program.<br><br>
 *`(Context menu - Options - Getting started)`*
 
 Here you will find more information about the m-TVGuide settings.
+
+## Commands
+
+#### Exit
+(Escape, back if not playing or Exit On Back setting)
