@@ -8,7 +8,7 @@
 **Return to TV window**<br>
 *`(Shortcut key [ C ] or [ CONTEXT ])`*
 
-**Navigation**<br>
+**Movement**<br>
 *`(Shortcut key [ UP ], [ DOWN ], [ LEFT ], [ RIGHT ], [ PG UP ], [ PG DOWN ])`*
 
 **Play channel**<br>
