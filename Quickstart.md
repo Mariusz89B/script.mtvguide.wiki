@@ -153,7 +153,7 @@ Here you will find more information about the m-TVGuide settings.
 **Show OSD**<br>
 *`(I, info)`*
 
-**Change to next/prev channel**<br>
+**Change to next / prev channel**<br>
 *`(Page up, page down)`*
 
 **Show listing view**<br>
@@ -167,16 +167,16 @@ Here you will find more information about the m-TVGuide settings.
 **Close OSD window**<br>
 *`(Back, escape)`*
 
-**Next/prev channel**<br>
+**Next / prev channel**<br>
 *`(Up, down)`*
 
-**Next/prev program**<br>
+**Next / prev program**<br>
 *`(Left, right)`*
 
-**Change chaneel**<br>
+**Change channel**<br>
 *`(Select, enter, ok)`*
 
-**Change to next/prev channel**<br>
+**Change to next / prev channel**<br>
 *`(Page up, page down)`*
 
 **Show listing view**<br>
