@@ -1,6 +1,6 @@
 Information about main add-on tasks.
 
-# EPG
+## EPG
 
 🟢 - Indicates that the program has catchup / timeshift or is available for download.<br>
 <br>
