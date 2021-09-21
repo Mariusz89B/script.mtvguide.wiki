@@ -14,11 +14,11 @@
 **Programme information**<br>
 *`(Shortcut key [ I ] or [ INFO ])`*
 
-**Exit**<br>
-*`(Shortcut key [ ESC ] or [ BACK ])`*
-
 **Return to TV window**<br>
 *`(Shortcut key [ C ] or [ CONTEXT ])`*
+
+**Exit**<br>
+*`(Shortcut key [ ESC ] or [ BACK ])`*
 
 ## TV window
 
