@@ -164,12 +164,6 @@ Here you will find more information about the m-TVGuide settings.
 
 ### OSD window
 
-**Return to EPG window and stop playback (while OSD closed)**<br>
-*`(Escape)`*
-
-**Return to EPG window (while OSD closed)**<br>
-*`(Back)`*
-
 **Close OSD window**<br>
 *`(Back, escape)`*
 
