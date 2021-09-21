@@ -57,6 +57,11 @@ Listings views can be brought up by channel list, now, next, reminders, recordin
 
 ### Options
 
+Opens side menu.
+<br>
+
+### Settings
+
 Addon settings.
 <br>
 
