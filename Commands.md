@@ -31,6 +31,9 @@ Default keyboard and remote commands.
 *`(Shortcut key [ BACK ])`*
 
 **Show OSD**<br>
+*`(Shortcut key [ ENTER ] or [ OK ])`*
+
+**Show programme information**<br>
 *`(Shortcut key [ I ] or [ INFO ])`*
 
 **Change to next / prev channel**<br>
