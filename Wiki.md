@@ -73,11 +73,9 @@ If location is `[Url path]` this setting must contain a valid URL for the add-on
 If location is `[File path]` this setting must contain a valid path for the add-on to function.
 <br>
 
-### Enable only channels in pre-defined groups `[show_group_channels]`
+### Append fixed country code for all channels `[append_country_code]`
 
-*`(Enabled, Disabled)`*
-
-If enabled only channels in pre-defined groups are displayed in the EPG list, might reduce loading time.
+Append a country code for all channels, this will add a fixed string to the end of the channel name.
 <br>
 
 ### Stop playback while switching stream `[playlist_stop_when_starting]`
@@ -134,9 +132,11 @@ If there are any changes to EPG on the server it will automatically be loaded in
 If enabled channels from basemap are matched with both 'channel id' and 'display name' tag in EPG, as default only 'channel id' tag is used.
 <br>
 
-### Append fixed country code for all channels `[append_country_code]`
+### Enable only channels in pre-defined groups `[show_group_channels]`
 
-Append a country code for all channels, this will add a fixed string to the end of the channel name.
+*`(Enabled, Disabled)`*
+
+If enabled only channels in pre-defined groups are displayed in the EPG list, might reduce loading time.
 <br>
 
 ### Use fast EPG parser `[useCustomParser]`
