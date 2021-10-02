@@ -127,7 +127,7 @@ If there are any changes to EPG on the server it will automatically be loaded in
 
 ### EPG update interval `[epg_interval]`
 
-*`(time)`*
+*`(hours, days)`*
 
 How often the add-on will try to update the xmltv EPG file.
 <br>
