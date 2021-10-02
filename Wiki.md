@@ -125,6 +125,13 @@ Show only assigned streams in the EPG list.
 If there are any changes to EPG on the server it will automatically be loaded into the add-on, else EPG will be renewed when generated days have been terminated.
 <br>
 
+### EPG update interval `[epg_interval]`
+
+*`(time)`*
+
+How often the add-on will try to update the xmltv EPG file.
+<br>
+
 ### Enable detection of alternative channel names `[epg_display_name]`
 
 *`(Enabled, Disabled)`*
