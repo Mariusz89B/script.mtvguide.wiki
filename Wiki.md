@@ -153,6 +153,8 @@ More extended information is being ruled out for faster loading times.
 
 ### Refresh EPG table periodically `[refresh_streams]`
 
+*`(Enabled, Disabled)`*
+
 Refresh the time table periodically to actual program.
 <br>
 
@@ -166,6 +168,7 @@ If enabled program logos will be displayed instead of channel names.
 ### Show program thumbnail `[show_program_logo]`
 
 *`(Enabled, Disabled)`*
+
 If enabled it will display program thumbnails instead of add-on logo.<br><br>
 
 ## File
