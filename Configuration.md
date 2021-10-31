@@ -1,4 +1,4 @@
-## # m-TVGuide
+## m-TVGuide
 
 m-TVGuide is a XMLTV electronic program guide application for listings and help manage your TV viewing.
 
