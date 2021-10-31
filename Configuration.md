@@ -10,12 +10,12 @@ Matching is done using the XMLTV program channel ID and display-names with playl
 
 XMLTV is the only supported format for EPG used in m-TVGuide. For faster loading times, provide an compressed EPG in eg. zip. or gz. format, as uncompressed formats such as xml. will take longer time to load.
 
-See wiki:
+*Wiki:
 https://github.com/Mariusz89B/script.mtvguide/wiki/Wiki#source-source
 
 ## Categories
 
 m-TVGuide also provides the possibility to group channels into predefined regions. This to make it easier to categorize channels in several regions.
 
-See wiki:
+*Wiki:
 https://github.com/Mariusz89B/script.mtvguide/wiki/Wiki#enable-only-channels-in-pre-defined-groups-show_group_channels
