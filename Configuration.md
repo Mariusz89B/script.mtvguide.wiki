@@ -4,4 +4,10 @@ m-TVGuide is a XMLTV electronic program guide application for listings and help 
 
 To each XMLTV program channel it's possible to match a playlist M3U channel and play it directly from the guide itself.
 
+## Matching
+
 Matching is done using the XMLTV program channel ID and display-names with playlist M3U channel names. Predefined basemaps are also included with a regex  channel matching.
+
+## EPG
+
+XMLTV is the only supported format for EPG used in m-TVGuide. For faster loading times, provide an compressed EPG in eg. zip. or gz. format, as uncompressed formats such as xml. will take longer time to load.
