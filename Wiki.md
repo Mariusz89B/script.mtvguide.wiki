@@ -73,7 +73,12 @@ If location is `[Url path]` this setting must contain a valid URL for the add-on
 If location is `[File path]` this setting must contain a valid path for the add-on to function.
 <br>
 
-### Append fixed country code for all channels `[append_country_code]`
+### Replace country code `[pattern]`
+
+Select to replace country code pattern to match M3U playlist channels with EPG channel id or display.names.
+<br>
+
+### Append fixed country code `[append_country_code]`
 
 Append a country code for all channels, this will add a fixed string to the end of the channel name.
 <br>
