@@ -80,7 +80,7 @@ For the automatic country code replacement, the add-on scans throughout the stri
 * Country name - Poland
 * Remove all definitions
 
-If remove all definitions is selected, it will clear all definitions and country codes in string, eg. TV, HD, PL ect.
+If remove all definitions is selected, it will clear all definitions and country codes in string, eg. TV, HD, 4K, PL, POL ect.
 
 eg.
 
