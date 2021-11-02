@@ -10,12 +10,69 @@ Matching is done using the XMLTV program channel ID and display-names with playl
 
 XMLTV is the only supported format for EPG used in m-TVGuide. For faster loading times, provide an compressed EPG in eg. zip. or gz. format, as uncompressed formats such as xml. will take longer time to load.
 
-*Wiki:
 https://github.com/Mariusz89B/script.mtvguide/wiki/Wiki#source-source
 
 ## Categories
 
 m-TVGuide also provides the possibility to group channels into predefined regions. This to make it easier to categorize channels in several regions.
 
-*Wiki:
 https://github.com/Mariusz89B/script.mtvguide/wiki/Wiki#enable-only-channels-in-pre-defined-groups-show_group_channels
+
+## Stream matching
+
+### EPG
+
+```xml
+<channel id="Canal+ Premium PL">
+    <display-name lang="pl">Canal+ Premium PL</display-name>
+    <display-name lang="pl">Canal+ Premium FHD PL</display-name>
+    <display-name lang="pl">Canal+ Premium FHD VIP PL</display-name>
+    <display-name lang="pl">Canal+ Premium FHD</display-name>
+    <display-name lang="pl">Canal+ Premium HD VIP PL</display-name>
+    <display-name lang="pl">Canal+ Premium HD</display-name>
+    <display-name lang="pl">Canal+ Premium SD PL</display-name>
+    <display-name lang="pl">Canal+ Premium SD VIP PL</display-name>
+    <display-name lang="pl">Canal+ Premium SD</display-name>
+    <display-name lang="pl">Canal+ Premium VIP PL</display-name>
+    <display-name lang="pl">Canal+ Premium</display-name>
+    <display-name lang="pl">PL Canal+ Premium FHD</display-name>
+    <display-name lang="pl">PL Canal+ Premium HD</display-name>
+    <display-name lang="pl">PL Canal+ Premium SD</display-name>
+    <display-name lang="pl">PL Canal+ Premium</display-name>
+    <display-name lang="pl">PL: Canal+ Premium FHD</display-name>
+    <display-name lang="pl">PL: Canal+ Premium HD</display-name>
+    <display-name lang="pl">PL: Canal+ Premium SD</display-name>
+    <display-name lang="pl">PL: Canal+ Premium</display-name>
+    <display-name lang="pl">PL| Canal+ Premium FHD</display-name>
+    <display-name lang="pl">PL| Canal+ Premium HD</display-name>
+    <display-name lang="pl">PL| Canal+ Premium SD</display-name>
+    <display-name lang="pl">PL| Canal+ Premium</display-name>
+    <display-name lang="pl">|PL| Canal+ Premium FHD</display-name>
+    <display-name lang="pl">|PL| Canal+ Premium HD</display-name>
+    <display-name lang="pl">|PL| Canal+ Premium SD</display-name>
+    <display-name lang="pl">|PL| Canal+ Premium</display-name>
+  </channel>
+```
+Add-on is able to recognize both the "channel id" and the "display-name". For the "display-name" to be matched with a stream, enable detection of alternative channel names in settings. This will iterate through every provided "display-name", and can increase loading times.
+
+https://github.com/Mariusz89B/script.mtvguide/wiki/Wiki#enable-detection-of-alternative-channel-names-epg_display_name
+
+
+### Playlist M3U
+
+```xml
+#EXTINF:-1 tvg-id="Canal+ Premium PL" tvg-name="Canal+ Premium FHD PL" tvg-logo="" group-title="Poland",Canal+ Premium FHD PL
+```
+When loading a playlist, stream name is extracted from the EXTINF string. Both the "tvg-id" and channel name at the end of the string is matched with EPG.
+
+In case of playlist stream channel is missing a country code, it is possible to let the add-on automatically assign it by selecting replace country code setting or manually append a fixed country code.
+
+https://github.com/Mariusz89B/script.mtvguide/wiki/Wiki#replace-country-code-pattern
+https://github.com/Mariusz89B/script.mtvguide/wiki/Wiki#append-fixed-country-code-append_country_code
+
+### Basemap
+
+```xml
+<channel id="CANAL+ PREMIUM, CANAL+ PREMIUM PL" title="(?=(CANAL|C)\s*(\+|PLUS)?(\s*PREMIUM)?(\s*TV)?(\s*(HD|UHD|4K))?\s*PL$)" strm=""/>
+```
+Stream channel names can also be matched using a basemap regex.
