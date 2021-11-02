@@ -53,7 +53,7 @@ https://github.com/Mariusz89B/script.mtvguide/wiki/Wiki#enable-only-channels-in-
     <display-name lang="pl">|PL| Canal+ Premium</display-name>
   </channel>
 ```
-Add-on is able to recognize both the "channel id" and the "display-name". For the "display-name" to be matched with a stream, enable detection of alternative channel names in settings. This will iterate through every provided "display-name", and can increase loading times.
+Add-on is able to recognize both the "channel id" and the "display-name". For the "display-name" to be matched with a stream by enabling detection of alternative channel names in settings. This will iterate through every provided "display-name", and can increase loading times.
 
 https://github.com/Mariusz89B/script.mtvguide/wiki/Wiki#enable-detection-of-alternative-channel-names-epg_display_name
 
