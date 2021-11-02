@@ -89,4 +89,4 @@ https://github.com/Mariusz89B/script.mtvguide/wiki/Wiki#append-fixed-country-cod
 ```
 Stream channel names can also be matched using a basemap regex. A playlist channel name is matched with the regex and outputs as a "channel id" from the basemap which in turn matches the "channel id" in EPG.
 
-Basemap "channel id" are splited with ", " to increase match.
+Basemap "channel id" are splited with ", " to output multiple names.
