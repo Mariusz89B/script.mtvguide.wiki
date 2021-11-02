@@ -14,7 +14,7 @@ https://github.com/Mariusz89B/script.mtvguide/wiki/Wiki#source-source
 
 ## Categories
 
-m-TVGuide also provides the possibility to group channels into predefined regions. This to make it easier to categorize channels in several regions.
+The add-on also provides the possibility to group channels into predefined regions. This to make it easier to categorize channels in several regions.
 
 https://github.com/Mariusz89B/script.mtvguide/wiki/Wiki#enable-only-channels-in-pre-defined-groups-show_group_channels
 
@@ -53,7 +53,7 @@ https://github.com/Mariusz89B/script.mtvguide/wiki/Wiki#enable-only-channels-in-
     <display-name lang="pl">|PL| Canal+ Premium</display-name>
   </channel>
 ```
-Add-on is able to recognize both the "channel id" and the "display-name". For the "display-name" to be matched with a stream by enabling detection of alternative channel names in settings. This will iterate through every provided "display-name", and can increase loading times.
+Matching is made for both the "channel id" and the "display-name". For the "display-name" to be matched with a stream you need to enable detection of alternative channel names in settings. This will iterate through every provided "display-name", and can increase loading times.
 
 https://github.com/Mariusz89B/script.mtvguide/wiki/Wiki#enable-detection-of-alternative-channel-names-epg_display_name
 
