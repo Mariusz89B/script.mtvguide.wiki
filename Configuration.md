@@ -18,7 +18,7 @@ The add-on also provides the possibility to group channels into predefined regio
 
 https://github.com/Mariusz89B/script.mtvguide/wiki/Wiki#enable-only-channels-in-pre-defined-groups-show_group_channels
 
-## Stream matching
+## Channel matching
 
 Provided examples of EPG, playlists and basemaps formats.
 
@@ -102,7 +102,7 @@ https://github.com/Mariusz89B/script.mtvguide/wiki/Wiki#append-fixed-country-cod
 ```xml
 <channel id="CANAL+ PREMIUM, CANAL+ PREMIUM PL" title="(?=(CANAL|C)\s*(\+|PLUS)?(\s*PREMIUM)?(\s*TV)?(\s*(HD|UHD|4K))?\s*PL$)" strm=""/>
 ```
-Stream channel names can also be matched using a basemap regex. A playlist channel name is matched with the regex and outputs as a "channel id" from the basemap which in turn matches the "channel id" in EPG.
+Playlist channel names can also be matched using a basemap regex. A playlist channel name is matched with the regex and outputs as a "channel id" from the basemap which in turn matches the "channel id" in EPG.
 
 Basemap "channel id" are splited with ", " to output multiple channel ids.
 
