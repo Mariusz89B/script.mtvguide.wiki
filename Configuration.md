@@ -65,9 +65,22 @@ https://github.com/Mariusz89B/script.mtvguide/wiki/Wiki#enable-detection-of-alte
 ```xml
 #EXTINF:-1 tvg-id="Canal+ Premium PL" tvg-name="Canal+ Premium FHD PL" tvg-logo="" group-title="Poland",Canal+ Premium FHD PL
 ```
-When loading a playlist, stream name is extracted from the EXTINF string. Channel name at the end of the string is matched with EPG, as for the "tvg-id" it will match if channel name is missing or if it is enabled in settings.
+When loading a playlist, stream name is extracted from the EXTINF string. The channel name at the end of the string is matched with EPG, as for the "tvg-id" it will match if channel name is missing or if it is enabled in settings.
 
 In case of playlist stream channel is missing a country code, it is possible to let the add-on automatically assign it by selecting replace country code setting or manually append a fixed country code.
+
+For the automatic country code replacement, the add-on scans trough out the string for any langual connection. If detected a country code will be added at the end of the string using the selected pattern.
+
+### Replace country code patterns
+
+* Default - No changes are made
+* Alpha-2 [CC] - PL
+* Alpha-3 [CCC] - POL
+* ccTLD [.cc] - .pl
+* Country name - Poland
+* Remove all definitions
+
+If remove all definitions is selected, it will clear all definitions and country codes in string, eg. TV, HD, PL ect.
 
 eg.
 
