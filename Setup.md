@@ -113,3 +113,4 @@ To display a channel with provided stream, the channel name in playlists must be
 m-TVGuide only displays channels provided in the EPG, as it is a electronic program guide unlike other similar IPTV program applications that display all playlist content.
 
 For more information about add-on settings, please see Wiki.
+https://github.com/Mariusz89B/script.mtvguide/wiki/Wiki
