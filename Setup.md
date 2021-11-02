@@ -106,7 +106,7 @@ Playlist channel names can also be matched using a basemap regex. A playlist cha
 
 Basemap "channel id" are splited with ", " to output multiple channel ids.
 
-### Conclusion
+## Conclusion
 
 To display a channel with provided stream, the channel name in playlists must be equal with the channel id or display-name in EPG. 
 
