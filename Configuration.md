@@ -73,7 +73,7 @@ For the automatic country code replacement, the add-on scans trough out the stri
 
 ### Replace country code patterns
 
-* Default - No changes are made
+* Default - No changes
 * Alpha-2 [CC] - PL
 * Alpha-3 [CCC] - POL
 * ccTLD [.cc] - .pl
