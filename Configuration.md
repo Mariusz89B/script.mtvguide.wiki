@@ -8,7 +8,7 @@ Matching is done using the XMLTV program channel id and display-name with playli
 
 ## EPG
 
-XMLTV is the only supported format for EPG used in m-TVGuide. For faster loading times, provide an compressed EPG in eg. zip. or gz. format, as uncompressed formats such as xml. will take longer time to load.
+XMLTV is the only supported format for EPG used in m-TVGuide. For faster loading times, provide an compressed EPG in eg. zip. or gz. format, as uncompressed formats such as .xml will take longer time to load.
 
 https://github.com/Mariusz89B/script.mtvguide/wiki/Wiki#source-source
 
