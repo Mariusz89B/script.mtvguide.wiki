@@ -55,7 +55,7 @@ Provided examples of EPG, playlists and basemaps formats.
     <display-name lang="pl">|PL| Canal+ Premium</display-name>
   </channel>
 ```
-Matching is made for both the "channel id" and the "display-name". For the "display-name" to be matched with a stream channel name you need to enable detection of alternative channel names in settings. This will iterate through every provided "display-name", and might vastly increase loading times.
+Matching is made for both the "channel id" and the "display-name". For the "display-name" to be matched with a playlist channel name you need to enable detection of alternative channel names in settings. This will iterate through every provided "display-name", and might vastly increase loading times.
 
 https://github.com/Mariusz89B/script.mtvguide/wiki/Wiki#enable-detection-of-alternative-channel-names-epg_display_name
 
@@ -65,9 +65,9 @@ https://github.com/Mariusz89B/script.mtvguide/wiki/Wiki#enable-detection-of-alte
 ```xml
 #EXTINF:-1 tvg-id="Canal+ Premium PL" tvg-name="Canal+ Premium FHD PL" tvg-logo="" group-title="Poland",Canal+ Premium FHD PL
 ```
-When loading a playlist, stream name is extracted from the EXTINF string. The channel name at the end of the string is matched with EPG, as for the "tvg-id" it will match if channel name is missing or if it is enabled in settings.
+While loading a playlist, playlist channel name is extracted from the EXTINF string. The channel name at the end of the string is matched with EPG, as for the "tvg-id" it will match if channel name is missing or if it is enabled in settings.
 
-In case of playlist stream channel is missing a country code, it is possible to let the add-on automatically assign it by selecting replace country code setting or manually append a fixed country code.
+In case of playlist channel name is missing a country code, it is possible to let the add-on automatically assign it by selecting replace country code setting or manually append a fixed country code.
 
 For the automatic country code replacement, the add-on scans throughout the string for any langual connection. If detected a country code will be added at the end of the string using the selected pattern.
 
