@@ -20,7 +20,7 @@ https://github.com/Mariusz89B/script.mtvguide/wiki/Wiki#enable-only-channels-in-
 
 ## Channel matching
 
-Provided examples of EPG, playlists and basemaps formats and understanding.
+Provided examples of EPG, playlists and basemaps formats and understanding about channel matching.
 
 ### EPG
 
