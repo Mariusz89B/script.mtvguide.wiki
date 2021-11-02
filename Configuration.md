@@ -71,7 +71,7 @@ In case of playlist stream channel is missing a country code, it is possible to 
 
 For the automatic country code replacement, the add-on scans trough out the string for any langual connection. If detected a country code will be added at the end of the string using the selected pattern.
 
-### Replace country code patterns
+#### Replace country code patterns
 
 * Default - No changes
 * Alpha-2 [CC] - PL
