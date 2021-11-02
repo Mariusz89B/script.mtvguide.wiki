@@ -67,6 +67,18 @@ When loading a playlist, stream name is extracted from the EXTINF string. Both t
 
 In case of playlist stream channel is missing a country code, it is possible to let the add-on automatically assign it by selecting replace country code setting or manually append a fixed country code.
 
+eg.
+
+Before appending:
+```xml
+#EXTINF:-1 tvg-id="Canal+ Premium" tvg-name="Canal+ Premium FHD" tvg-logo="" group-title="Poland",Canal+ Premium FHD
+```
+
+After appending:
+```xml
+#EXTINF:-1 tvg-id="Canal+ Premium" tvg-name="Canal+ Premium FHD" tvg-logo="" group-title="Poland",Canal+ Premium FHD PL
+```
+
 https://github.com/Mariusz89B/script.mtvguide/wiki/Wiki#replace-country-code-pattern
 https://github.com/Mariusz89B/script.mtvguide/wiki/Wiki#append-fixed-country-code-append_country_code
 
