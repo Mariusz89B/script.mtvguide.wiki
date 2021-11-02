@@ -108,6 +108,6 @@ Basemap "channel id" are splited with ", " to output multiple channel ids.
 
 ### Conclusion
 
-To display a channel with provided stream, the channel name in playlists must be equal with the channel name in EPG. 
+To display a channel with provided stream, the channel name in playlists must be equal with the channel id or display-name in EPG. 
 
 m-TVGuide only displays channels provided in the EPG, as it is a electronic program guide unlike other similar IPTV program applications that display all playlist content. 
