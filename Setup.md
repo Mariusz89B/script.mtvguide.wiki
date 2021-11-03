@@ -67,6 +67,8 @@ https://github.com/Mariusz89B/script.mtvguide/wiki/Wiki#enable-detection-of-alte
 ```
 While loading a playlist, playlist channel name is extracted from the EXTINF string. The channel name at the end of the string is matched with EPG, as for the "tvg-id" it will match if channel name is missing or if it is enabled in settings.
 
+https://github.com/Mariusz89B/script.mtvguide/wiki/Wiki#enable-tvg-id-matching-tvg_id
+
 In case of playlist channel name is missing a country code, it is possible to let the add-on automatically assign it by selecting replace country code setting or manually append a fixed country code.
 
 For the automatic country code replacement, the add-on scans throughout the string for any langual connection. If detected a country code will be added at the end of the string using the selected pattern.
