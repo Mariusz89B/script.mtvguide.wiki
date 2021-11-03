@@ -149,6 +149,13 @@ If enabled channels from basemap are matched with both 'channel id' and 'display
 If enabled only channels in pre-defined groups are displayed in the EPG list, might reduce loading time.
 <br>
 
+### Enable tvg-id matching `[tvg_id]`
+
+*`(Enabled, Disabled)`*
+
+Add-on matches tvg-id channel names.
+<br>
+
 ### Use fast EPG parser `[useCustomParser]`
 
 *`(Enabled, Disabled)`*
