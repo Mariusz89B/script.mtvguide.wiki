@@ -83,6 +83,11 @@ Select to replace country code pattern to match M3U playlist channels with EPG c
 Append a country code for all channels, this will add a fixed string to the end of the channel name.
 <br>
 
+### Add User-Agent `[user_agent]`
+
+Add a User-Agent to redirect stream.
+<br>
+
 ### Stop playback while switching stream `[playlist_stop_when_starting]`
 
 *`(Enabled, Disabled)`*
