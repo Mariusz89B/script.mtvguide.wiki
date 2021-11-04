@@ -101,6 +101,8 @@ After appending:
 https://github.com/Mariusz89B/script.mtvguide/wiki/Wiki#replace-country-code-pattern
 https://github.com/Mariusz89B/script.mtvguide/wiki/Wiki#append-fixed-country-code-append_country_code
 
+#### Missing country code
+
 Keep in mind, if a playlist channel is missing a country code it will be filtered out unless you disable the setting only channels in pre-defined groups.
 Disabling channels in pre-defined groups might vastly increase startup loading time, as the add-on will load all playlist content.
 
