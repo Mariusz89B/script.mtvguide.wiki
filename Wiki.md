@@ -85,7 +85,7 @@ Append a country code for all channels, this will add a fixed string to the end 
 
 ### Add User-Agent `[user_agent]`
 
-Add a User-Agent to redirect stream.
+Add a User-Agent request header to change the default network peer identifier to eg. redirect a stream.
 <br>
 
 ### Stop playback while switching stream `[playlist_stop_when_starting]`
