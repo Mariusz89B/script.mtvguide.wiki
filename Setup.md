@@ -35,7 +35,7 @@ Programme information
   </programme>
 ```
 
-Each downloaded EPG file contains programme information based on number of days that been generetad.
+Downloaded EPG file contains programme information based on number of days that have been generetad, the content differs from each provider.
 
 ## Categories
 
