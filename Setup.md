@@ -15,7 +15,7 @@ https://github.com/Mariusz89B/script.mtvguide/wiki/Wiki#source-source
 The EPG contains information about programmes for each channel such as title, description, category ect.
 
 eg.
-```
+```xml
   <programme start="20211105062500 +0000" stop="20211105071000 +0000" channel="Canal+ Premium">
     <title lang="pl">The Crew</title>
     <desc lang="pl">Historia załogi Ocean Challenge Yacht Club, która bierze udział w Rolex Fastnet 2019. Ekipa żegluje u wybrzeży Wielkiej Brytanii. Walczy nie tylko z innymi zespołami, lecz także z siłami natury.</desc>
