@@ -12,9 +12,11 @@ XMLTV is the only supported format for EPG used in m-TVGuide. For faster loading
 
 https://github.com/Mariusz89B/script.mtvguide/wiki/Wiki#source-source
 
-The EPG contains information about programmes for each channel such as title, description, category, start and endtime ect.
+The EPG contains information about programmes for each channel such as title, description, category, timezone, start and endtime ect.
 
 eg.
+
+Programme information
 ```xml
   <programme start="20211105062500 +0000" stop="20211105071000 +0000" channel="Canal+ Premium PL">
     <title lang="pl">The Crew</title>
@@ -33,8 +35,7 @@ eg.
   </programme>
 ```
 
-
-
+Each downloaded EPG file contains programme information based on number of days that been generetad.
 
 ## Categories
 
