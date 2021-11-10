@@ -98,7 +98,7 @@ https://github.com/Mariusz89B/script.mtvguide/wiki/Wiki#enable-tvg-id-matching-t
 
 In case of playlist channel name is missing a country code, it is possible to let the add-on automatically assign it by selecting replace country code setting or manually append a fixed country code.
 
-For the automatic country code replacement, the add-on scans throughout the string for any langual connection. If detected a country code will be added at the end of the string using the selected pattern.
+For the automatic country code replacement, the add-on scans throughout the string for any langual connection. If detected, a country code will be added at the end of the string using the selected pattern.
 
 #### Replace country code patterns
 
