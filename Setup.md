@@ -35,7 +35,7 @@ Programme information
   </programme>
 ```
 
-Downloaded EPG file contains programme information based on number of days that have been generated, the content differs from each provider but a typical EPG provides information covering a span of 3 to 7 days. Some providers may even provide EPG containing archive content with multiple days available in the past.
+A electronic program guide (EPG) file contains programme information based on number of days that have been generated, the content differs from each provider but a typical EPG provides information covering a span of 3 to 7 days. Some providers may even provide EPG containing archive content with multiple days available in the past.
 
 ## Categories
 
