@@ -75,7 +75,7 @@ If location is `[File path]` this setting must contain a valid path for the add-
 
 ### Replace country code `[pattern]`
 
-Select to replace country code pattern to match M3U playlist channels with EPG channel id or display.names.
+Select to replace country code pattern to match M3U playlist channels with EPG channel id or display-names.
 <br>
 
 ### Append fixed country code `[append_country_code]`
