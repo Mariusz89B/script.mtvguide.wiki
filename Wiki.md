@@ -282,11 +282,17 @@ Start playing selected channel by number.
 Adjust timebar offset.
 <br>
 
-### Show service notification `[notifications_enabled]`
+### Show service notification `[service_notifications_enabled]`
 
 *`(Enabled, Disabled)`*
 
 Recieve important system notifications.<br><br>
+
+### Show programme notification `[program_notifications_enabled]`
+
+*`(Enabled, Disabled)`*
+
+Recieve notifications regarding scheduled programs.<br><br>
 
 ## Sleep timer
 
