@@ -286,7 +286,8 @@ Adjust timebar offset.
 
 *`(Enabled, Disabled)`*
 
-Recieve important system notifications.<br><br>
+Recieve important system notifications.
+<br>
 
 ### Show programme notification `[program_notifications_enabled]`
 
