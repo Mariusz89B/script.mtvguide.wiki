@@ -719,7 +719,7 @@ Install font pack for selected add-on skin.
 
 ### Restore fonts `[RunScript($CWD/skins.py, RestoreFont)]`
 
-Restore current Kodi skin Font.xml file to it's original state and deletes all add-on skin fonts modifications.<br><br>
+Restore current Kodi skin Font.xml file to it's original state and deletes all add-on skin fonts modifications.<br>
 
 ### Delete all skins `[RunScript($CWD/skins.py, DeleteSkins)]`
 
