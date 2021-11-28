@@ -37,6 +37,10 @@ Programme information
 
 A electronic program guide (EPG) file contain programme information based on number of days that have been generated, the content differs from each provider but a typical EPG provides information covering a span of 3 to 7 days. Some providers may even provide EPG containing archive content with multiple days available in the past.
 
+#### EPG interval
+
+EPG interval can be set on how often to update the EPG file, if the file contains a span of eg. 2 days then 48 hours is enough to keep the file updated. Auto setting will update the EPG file when a new file is available on server.
+
 ## Categories
 
 The add-on also provides the possibility to group channels into predefined regions. This to make it easier to categorize channels in several regions.
