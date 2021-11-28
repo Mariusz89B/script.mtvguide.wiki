@@ -39,7 +39,7 @@ A electronic program guide (EPG) file contain programme information based on num
 
 #### EPG interval
 
-EPG interval can be set on how often to update the EPG file, if the file contains a span of eg. 2 days then 48 hours is enough to keep the file updated. Auto setting will update the EPG file when a new file is available on server.
+EPG interval can be set on how often to update the EPG file, if the file contains a span of eg. 3 days then 48 hours is enough to keep the file updated as the Auto setting will update the EPG file when a new file is available on server.
 
 https://github.com/Mariusz89B/script.mtvguide/wiki/Wiki#epg-update-interval-epg_interval
 
