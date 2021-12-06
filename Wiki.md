@@ -505,6 +505,8 @@ Clears all program reminders.
 Clears all program recordings.
 <br>
 
+#### Backup
+
 ### Export setings `[RunScript($CWD/settingsImportExport.py, Export)]`
 
 Export and create backup for add-on settings.
@@ -514,6 +516,8 @@ Export and create backup for add-on settings.
 
 Import backuped add-on settings.
 <br>
+
+#### Database
 
 ### Increase database write performance `[pragma_mode]`
 
