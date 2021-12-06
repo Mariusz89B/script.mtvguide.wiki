@@ -515,6 +515,11 @@ Export and create backup for add-on settings.
 Import backuped add-on settings.
 <br>
 
+### Increase database write performance `[pragma_mode]`
+
+If enabled database Write-Ahead Logging (WAL) will be used to increase write performance. Be aware that it reduces the data consistency guarantees in case of hardware failure.
+<br>
+
 ### Delete custom streams `[RunScript($CWD/cleardb.py, clearCustom)]`
 
 Delete all streams that have been manually assigned.
