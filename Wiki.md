@@ -517,7 +517,7 @@ Export and create backup for add-on settings.
 Import backuped add-on settings.
 <br>
 
-## Database
+## System management
 
 ### Increase database write performance `[pragma_mode]`
 
