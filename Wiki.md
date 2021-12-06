@@ -237,6 +237,12 @@ Show adult content.
 Show video on demand content.
 <br>
 
+### Auto timezone `[auto_time_zone]`
+
+*`(Enabled, Disabled)`*
+
+Automatically adjusts timezone to value provided in EPG file.
+
 ### Timezone UTC `[time_zone]`
 
 Select local time `(Default is set to +01.00)`.<br><br>
