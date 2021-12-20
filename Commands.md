@@ -1,9 +1,9 @@
 ![](http://mods-kodi.pl/users/71021107/grafiki/m-tvguide_logo_small_moras86.png)
-# Commands
+## Commands
 
 Default keyboard and remote commands.
 
-## EPG window
+### EPG window
 
 **Movement**<br>
 *`(Shortcut key [ UP ], [ DOWN ], [ LEFT ], [ RIGHT ], [ PG UP ], [ PG DOWN ])`*
@@ -23,7 +23,7 @@ Default keyboard and remote commands.
 **Exit**<br>
 *`(Shortcut key [ ESC ] or [ BACK ])`*
 
-## TV window
+### TV window
 
 **Return to EPG window and stop playback**<br>
 *`(Shortcut key [ ESC ] or [ BACK X2 ])`*
@@ -46,7 +46,7 @@ Default keyboard and remote commands.
 **Change to last channel**<br>
 *`(Shortcut key [ CUSTOM ])`*
 
-## OSD window
+### OSD window
 
 **Close OSD window**<br>
 *`(Shortcut key [ ESC ] or [ BACK ])`*
@@ -69,14 +69,14 @@ Default keyboard and remote commands.
 **Change to last channel**<br>
 *`(Shortcut key [ CUSTOM ])`*
 
-## PVR channel manager
+### PVR channel manager
 
-### 
+#### 
 
-## Listing view
+### Listing view
 
-### Now window
+#### Now window
 
-### Next window
+#### Next window
 
-### Listing window
+#### Listing window
