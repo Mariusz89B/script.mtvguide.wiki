@@ -1,3 +1,5 @@
+![](http://mods-kodi.pl/users/71021107/grafiki/m-tvguide_logo_small_moras86.png)
+
 First time using m-TVGuide? Use the built-in configuration tutorial by enabling it in the settings tab and then start the add-on, following the tutorial step by step will simplify the setup process.<br>
 
 ## EPG
