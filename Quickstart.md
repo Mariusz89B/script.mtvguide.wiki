@@ -1,3 +1,4 @@
+![](http://mods-kodi.pl/users/71021107/grafiki/m-tvguide_logo_small_moras86.png)
 Information about main add-on tasks.
 
 ## EPG
