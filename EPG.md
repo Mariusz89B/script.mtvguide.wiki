@@ -7,13 +7,13 @@ To get access to a Electronic program guide a Mods-kodi _(Premium Member)_ accou
 
 By making a donation, your account will be activated as a Premium Member. The submitted subsidy is temporary and will expire after the chosen date.
 
-#### Donations
+### Donations
 http://mods-kodi.pl/dotacje/index.php/sklep/
 
-#### Regulation
+### Regulation
 http://mods-kodi.pl/dotacje/index.php/regulamin/
 
-#### Information
+### Information
 _More information available on Mods-kodi website._<br>
 http://mods-kodi.pl/
 
