@@ -1,7 +1,7 @@
 ![](http://mods-kodi.pl/users/71021107/grafiki/m-tvguide_logo_small_moras86.png)<br>
 Information about main add-on tasks.
 
-## EPG
+## Main
 
 🟢 - Indicates that the program has catchup / timeshift or is available for download.<br>
 <br>
