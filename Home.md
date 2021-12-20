@@ -1,3 +1,4 @@
+![](http://mods-kodi.pl/users/71021107/grafiki/m-tvguide_logo_small_moras86.png)
 ## Repository
 
 Our repository with official releases available for download on following link:
