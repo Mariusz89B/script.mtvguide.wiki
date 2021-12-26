@@ -9,9 +9,10 @@ To install the repository, you must manually download and install the repository
 
 Download link above.
 
-1. Goto your Addons screen in Kodi
-2. Select "Install from Zip" and select the repository.mods-kodi-1.0.1.zip file you downloaded
-3. The repository is now installed and you can install m-TVGuide addon available in Video add-ons category.
+1. Copy your downloaded file to an USB drive and connect it to you Kodi device.
+2. Goto your Addons screen in Kodi
+3. Select "Install from Zip" and select the repository.mods-kodi-1.0.1.zip file you downloaded
+4. The repository is now installed and you can install m-TVGuide addon available in Video add-ons category.
 
 ## Features
 
