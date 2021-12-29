@@ -3,7 +3,7 @@
 Mods-kodi provide XMLTV format EPG for a number of different countries, with data including current and upcoming shows, title, description, episode, season, ratings, actor, production dates and much more.
 
 ## EPG 
-To get access to the Electronic program guides a Mods-kodi _(Premium Member)_ account is required. Submitted donations are voluntary and non-refundable. Donations are collected to the development and maintenance of the service.
+To get access to the Electronic program guides a Mods-kodi _(Premium Member)_ account is required. Submitted donations are voluntary and non-refundable. Donations are collected to the development and maintenance of our service.
 
 By making a donation, your account will be activated as a Premium Member. The submitted subsidy is temporary and will expire after the chosen date.
 
