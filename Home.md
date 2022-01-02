@@ -7,7 +7,7 @@ Our repository with official releases available for download on following link:
 ## Installation
 To install the repository, you must manually download and install the repository addon.
 
-Download content in the URL link above.
+Download repository in the URL link above.
 
 1. Copy the downloaded file to an USB drive and connect it to you Kodi device
 2. Goto your Addons screen in Kodi
