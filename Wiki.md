@@ -218,6 +218,8 @@ If location is `[Url Path]` this setting should contain a valid URL.
 If location is `[Url Path]` this setting should contain a valid URL.
 <br>
 
+***
+
 ### Select EPG`[showforeignChannels]`
 
 *`(Select)`*
@@ -238,6 +240,8 @@ Show adult content.
 
 Show video on demand content.
 <br>
+
+***
 
 ### Auto timezone `[auto_time_zone]`
 
