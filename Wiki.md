@@ -188,18 +188,18 @@ If enabled program logos will be displayed instead of channel names.
 
 *`(Enabled, Disabled)`*
 
-If enabled it will display program thumbnails instead of add-on logo.<br><br>
+If enabled it will display program thumbnails instead of add-on logo.<br>
+
+### Search for channel logos in `[xmltv_logo_folder]`
+
+Select a valid path with channel logos, if logos are missing.<br><br>
 
 ## File
 
 ### XMLTV file `[xmltv_file]`
 
 If location is `[File Path]` this setting should contain a valid path.
-<br>
-
-### Search for channel logos in `[xmltv_logo_folder]`
-
-Select a valid path with channel logos, if logos are missing.<br><br>
+<br><br>
 
 ## Url
 
