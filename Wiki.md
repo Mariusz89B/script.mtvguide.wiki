@@ -196,10 +196,11 @@ Select a valid path with channel logos, if logos are missing.
 
 _Logo filename must match the channel title and be formatted with low dash spaces and lowercase characters. Supported filetypes are .png only._<br>
 <br>_eg._
-<br>
-<br>
-_Channel name_ - TVP 1 PL<br><br>
-_Logo filename_ - tvp_1_pl.png
+<br><br>
+Channel name<br>
+`TVP 1 PL`<br><br>
+Logo filename<br>
+`tvp_1_pl.png`
 <br><br>
 
 ## File
