@@ -192,7 +192,7 @@ If enabled it will display program thumbnails instead of add-on logo.<br>
 
 ### Search for channel logos in `[xmltv_logo_folder]`
 
-Select a valid folder path with channel logos, if EPG logos are missing.
+Select a valid folder path with channel logos, if EPG logos are missing logos from the selected folder will be shown.
 
 _Logo filename must match the channel title and be formatted with low dash spaces and lowercase characters. Supported filetypes are .png only._<br>
 <br>_eg._
