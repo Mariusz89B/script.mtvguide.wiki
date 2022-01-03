@@ -192,7 +192,14 @@ If enabled it will display program thumbnails instead of add-on logo.<br>
 
 ### Search for channel logos in `[xmltv_logo_folder]`
 
-Select a valid path with channel logos, if logos are missing.<br><br>
+Select a valid path with channel logos, if logos are missing.
+
+_Logo filename must match the channel title and be formatted with low dash spaces and lowercase characters. Supported filetypes are .png only._<br>
+_eg._
+<br>
+_Channel name_ - TVP 1 PL<br>
+_Logo filename_ - tvp_1_pl.png
+<br><br>
 
 ## File
 
