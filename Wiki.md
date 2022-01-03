@@ -114,7 +114,7 @@ Select priority of playback service with 0 being the lowest and 11 the highest *
 
 Select where to find the XMLTV resource. The options are: `[File path]` - A path to an XMLTV file whether it be on the device or the local network, `[Url path]` - A URL specifying the location of the XMLTV file.<br>
 
-### Select EPG`[showforeignChannels]`
+### Select EPG`[countryChannels]`
 
 *`(Select)`*
 
