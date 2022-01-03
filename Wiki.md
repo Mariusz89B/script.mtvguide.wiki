@@ -121,7 +121,7 @@ Select where to find the XMLTV resource. The options are: `[File path]` - A path
 Provide EPG and select basemap region categories.
 <br><br>
 
-## Settings
+## Program guide settings
 
 ### Automatically assign streams `[AutoUpdateCid]`
 
