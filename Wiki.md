@@ -195,9 +195,10 @@ If enabled it will display program thumbnails instead of add-on logo.<br>
 Select a valid path with channel logos, if logos are missing.
 
 _Logo filename must match the channel title and be formatted with low dash spaces and lowercase characters. Supported filetypes are .png only._<br>
-_eg._
+<br>_eg._
 <br>
-_Channel name_ - TVP 1 PL<br>
+<br>
+_Channel name_ - TVP 1 PL<br><br>
 _Logo filename_ - tvp_1_pl.png
 <br><br>
 
