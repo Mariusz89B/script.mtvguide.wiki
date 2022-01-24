@@ -14,6 +14,8 @@ Download repository in the URL link above.
 3. Select "Install from Zip" and select the repository.mods-kodi-1.0.1.zip file you downloaded
 4. The repository is now installed and you can install m-TVGuide addon available in Video add-ons category.
 
+Start m-TVGuide and use the built-in configurator to setup your settings.
+
 ## Features
 
 - Easy setup
