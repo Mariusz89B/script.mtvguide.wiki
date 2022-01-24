@@ -1,5 +1,3 @@
-#  
-
 This is a Kodi add-on with support for an electronic tvguide (EPG) and that allows 
 streaming content from licensed television provider services.
 
