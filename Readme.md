@@ -1,3 +1,5 @@
+![](http://mods-kodi.pl/users/71021107/grafiki/m-tvguide_logo_small_moras86.png)<br><br>
+
 This is a Kodi add-on with support for an electronic tvguide (EPG) and that allows 
 streaming content from licensed television provider services.
 
