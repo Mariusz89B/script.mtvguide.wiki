@@ -44,9 +44,14 @@ Enables recording or downloading of the selected program.
 Opens the saved recording location.
 <br>
 
-### Channels
+### PVR channel manager
 
 Edit the order and visibility of channels.
+<br>
+
+### Add channel to group
+
+Add selected channel to your created favorite group.
 <br>
 
 ### Lists
