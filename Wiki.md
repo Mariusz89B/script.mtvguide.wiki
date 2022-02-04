@@ -258,6 +258,12 @@ Show video on demand content.
 
 Automatically adjusts timezone to value provided in EPG file.
 
+### Adjust to local timezone `[adjust_local_time]`
+
+*`(Enabled, Disabled)`*
+
+Adjust parsed EPG date to local timezone.
+
 ### Timezone UTC `[time_zone]`
 
 Select local time `(Default is set to +01.00)`.<br><br>
