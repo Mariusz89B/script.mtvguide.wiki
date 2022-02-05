@@ -517,11 +517,6 @@ Select size of displayed current time.<br><br>
 
 ## Database
 
-### Upload kodi log `[RunScript($CWD/logUploader.py, primary)]`
-
-Uploads your kodi.log file and returns an url you can post to seek help with an add-on issue. Be aware that this log file may contain sensitive information about your system.
-<br>
-
 ### Clear all reminders... `[RunScript($CWD/notification.py)]`
 
 Clears all program reminders.
@@ -771,6 +766,17 @@ Select a colour for different category.
 ### Default colours `[color]`
 
 Select a colour for default, focus, schedule and recording highlight.<br><br>
+
+## Debugging
+
+### Upload kodi log `[RunScript($CWD/logUploader.py, primary)]`
+
+Uploads your kodi.log file and returns an url you can post to seek help with an add-on issue. Be aware that this log file may contain sensitive information about your system.
+<br>
+
+### Enable debugging mode `[debug]`
+
+If enabled debugging mode will be turned on and a Debug menu will be visible in add-on context options.
 
 ## Update
 
