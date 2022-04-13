@@ -153,7 +153,7 @@ How often the add-on will try to update the xmltv EPG file.
 
 *`(Enabled, Disabled)`*
 
-If enabled channels from basemap are matched with both 'channel id' and 'display name' tag in EPG, as default only 'channel id' tag is used.
+If enabled channels from basemap are matched with both 'channel id' and 'display name' tag in EPG, as default only 'channel id' tag is used. Needs reloading of EPG to add 'display names' to database.
 <br>
 
 ### Enable only channels in pre-defined groups `[show_group_channels]`
