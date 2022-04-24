@@ -15,7 +15,7 @@ Choose a channel number.
 
 <img src="http://mods-kodi.pl/users/26246688/images/screenshot00004.png" width="75%" height="75%">
 
-<img src="http://mods-kodi.pl/users/26246688/all/ch.png" width="640" height="360">
+<img src="http://mods-kodi.pl/users/26246688/all/ch.png" width="75%" height="75%">
 
 ### Programme information
 
@@ -24,9 +24,9 @@ Choose a channel number.
 Information from EPG about the selected program.
 <br>
 
-<img src="http://mods-kodi.pl/users/26246688/all/screenshot00006_1.png" width="640" height="360">
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00006_1.png" width="75%" height="75%">
 
-<img src="http://mods-kodi.pl/users/26246688/all/screenshot00007_1.png" width="640" height="360">
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00007_1.png" width="75%" height="75%">
 
 ### Extended information
 
@@ -47,11 +47,11 @@ Enables reminder notifications when the program is about to start. Reminders can
 Enables recording or downloading of the selected program.
 <br>
 
-<img src="http://mods-kodi.pl/users/26246688/all/screenshot00001.png" width="640" height="360">
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00001.png" width="75%" height="75%">
 
-<img src="http://mods-kodi.pl/users/26246688/all/screenshot00009.png" width="640" height="360">
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00009.png" width="75%" height="75%">
 
-<img src="http://mods-kodi.pl/users/26246688/all/screenshot00010.png" width="640" height="360">
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00010.png" width="75%" height="75%">
 
 ### Recordings
 
@@ -63,22 +63,22 @@ Opens the saved recording location.
 Edit the order and visibility of channels.
 <br>
 
-<img src="http://mods-kodi.pl/users/26246688/all/screenshot00002.png" width="640" height="360">
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00002.png" width="75%" height="75%">
 
-<img src="http://mods-kodi.pl/users/26246688/all/screenshot00011.png" width="640" height="360">
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00011.png" width="75%" height="75%">
 
 ### Add channel to group
 
 Add selected channel to your created favorite group.
 <br>
 
-<img src="http://mods-kodi.pl/users/26246688/all/screenshot00015.png" width="640" height="360">
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00015.png" width="75%" height="75%">
 
-<img src="http://mods-kodi.pl/users/26246688/all/screenshot00016.png" width="640" height="360">
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00016.png" width="75%" height="75%">
 
-<img src="http://mods-kodi.pl/users/26246688/all/screenshot00017.png" width="640" height="360">
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00017.png" width="75%" height="75%">
 
-<img src="http://mods-kodi.pl/users/26246688/all/screenshot00019.png" width="640" height="360">
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00019.png" width="75%" height="75%">
 
 ### Lists
 
@@ -87,20 +87,20 @@ Add selected channel to your created favorite group.
 Listings views can be brought up by channel list, now, next, reminders, recordings and search engine.
 <br>
 
-<img src="http://mods-kodi.pl/users/26246688/all/screenshot00012.png" width="640" height="360">
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00012.png" width="75%" height="75%">
 
-<img src="http://mods-kodi.pl/users/26246688/all/screenshot00013.png" width="640" height="360">
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00013.png" width="75%" height="75%">
 
-<img src="http://mods-kodi.pl/users/26246688/all/screenshot00014.png" width="640" height="360">
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00014.png" width="75%" height="75%">
 
 ### Options
 
 Opens side menu.
 <br>
 
-<img src="http://mods-kodi.pl/users/26246688/all/screenshot00005.png" width="640" height="360">
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00005.png" width="75%" height="75%">
 
-<img src="http://mods-kodi.pl/users/26246688/all/screenshot00006.png" width="640" height="360">
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00006.png" width="75%" height="75%">
 
 ### Settings
 
@@ -133,9 +133,9 @@ Create a list of favorite programs that will be displayed in EPG.
 Add channel to list in EPG.
 <br>
 
-<img src="http://mods-kodi.pl/users/26246688/all/screenshot00007.png" width="640" height="360">
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00007.png" width="75%" height="75%">
 
-<img src="http://mods-kodi.pl/users/26246688/all/screenshot00008.png" width="640" height="360">
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00008.png" width="75%" height="75%">
 
 ### Remove added channel
 
@@ -143,9 +143,9 @@ Remove added channel in EPG list.
 <br>
 <br>
 
-<img src="http://mods-kodi.pl/users/26246688/all/screenshot00003.png" width="640" height="360">
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00003.png" width="75%" height="75%">
 
-<img src="http://mods-kodi.pl/users/26246688/all/screenshot00004.png" width="640" height="360">
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00004.png" width="75%" height="75%">
 
 ## Playing content
 
