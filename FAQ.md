@@ -24,6 +24,18 @@ Provide a playback service for m-TVGuide to use. Usually you only need to enter 
 
 ## Frequently asked questions
 
+### No channels in EPG list
+Please see setup section:
+https://github.com/Mariusz89B/script.mtvguide/wiki/Setup
+
+<br>
+
+### Missing channels
+If a channel is not available in EPG, it is possible to add a missing channel manually by using the add channel setting provided in the side menu. 
+https://github.com/Mariusz89B/script.mtvguide/wiki/Quickstart#add-channel
+
+<br>
+
 ### EPG url link is invalid message
 
 This usually means that the url link to EPG is incorrect, please make sure you provided a correct EPG url link. You can also try to reset the database in settings in case of multiple startup failures.
