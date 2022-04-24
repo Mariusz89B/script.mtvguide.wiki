@@ -43,6 +43,8 @@ Enables reminder notifications when the program is about to start. Reminders can
 Enables recording or downloading of the selected program.
 <br>
 
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00001.png" width="640" height="360">
+
 <img src="http://mods-kodi.pl/users/26246688/all/screenshot00009.png" width="640" height="360">
 
 <img src="http://mods-kodi.pl/users/26246688/all/screenshot00010.png" width="640" height="360">
@@ -56,6 +58,8 @@ Opens the saved recording location.
 
 Edit the order and visibility of channels.
 <br>
+
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00002.png" width="640" height="360">
 
 <img src="http://mods-kodi.pl/users/26246688/all/screenshot00011.png" width="640" height="360">
 
