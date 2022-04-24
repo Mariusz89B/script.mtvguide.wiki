@@ -68,6 +68,14 @@ Edit the order and visibility of channels.
 Add selected channel to your created favorite group.
 <br>
 
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00015.png" width="640" height="360">
+
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00016.png" width="640" height="360">
+
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00017.png" width="640" height="360">
+
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00019.png" width="640" height="360">
+
 ### Lists
 
 *`(Shortcut key [ CUSTOM ])`*
