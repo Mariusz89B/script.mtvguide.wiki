@@ -139,6 +139,10 @@ Remove added channel in EPG list.
 <br>
 <br>
 
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00003.png" width="640" height="360">
+
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00004.png" width="640" height="360">
+
 ## Playing content
 
 ### Switch stream
