@@ -41,11 +41,8 @@ This usually means that the url link to EPG is incorrect, please make sure you p
 
 ### Password for adult channels 
 
-The password is provided in the premium links section at:
-
-http://mods-kodi.pl/infusions/time_group_panel/premium
-
-*`(Premium account required)`*
+The password for adult channels is:
+`Mods`
 <br>
 
 ### Add-on has assigned channels but playback is not starting
