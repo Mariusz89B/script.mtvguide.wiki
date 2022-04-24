@@ -22,7 +22,7 @@ Url link to the EPG should be entered in EPG section in m-TVGuide settings.<br><
 
 Provide a playback service for m-TVGuide to use. Usually you only need to enter your username and password to login to the selected service. It is also possible to add a M3U playback list from a source or from a local file. These credentials should be entered in the TV Service or Playlists M3U section in m-TVGuide settings.<br><br>
 
-## FAQ
+## Frequently asked questions
 
 ### EPG url link is invalid message
 
