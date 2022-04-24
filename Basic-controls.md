@@ -3,6 +3,8 @@
 
 Default keyboard and remote commands.
 
+<img src="http://mods-kodi.pl/users/26246688/all/mtvguide_controls_2_1.png" width="640" height="640">
+
 ### EPG window
 
 **Movement**<br>
