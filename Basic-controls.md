@@ -3,8 +3,8 @@
 
 Default keyboard and remote commands.
 
-<img src="https://i.imgur.com/fQvwEvq.png" width="50%" height="50%">
-<img src="https://i.imgur.com/mgFdmGo.png" width="50%" height="50%">
+<img src="https://i.imgur.com/fQvwEvq.png" width="75%" height="75%">
+<img src="https://i.imgur.com/mgFdmGo.png" width="75%" height="75%">
 
 ### EPG window
 
