@@ -51,7 +51,7 @@ The password for adult channels:
 Make sure you provided a playback service for the add-on to use, see the services section above. If the playback service is not working, in first hand please contact the television service provider and make sure that the provided service is operational.
 <br>
 
-### Can't navigate with touch screen
+### Simple touch screen navigation
 
 Enable navigation panel for mouse or touch in settings tab.
 <br>
