@@ -4,7 +4,6 @@
 Default keyboard and remote commands.
 
 <img src="https://i.imgur.com/fQvwEvq.png" width="640" height="640">
-
 <img src="https://i.imgur.com/mgFdmGo.png" width="640" height="640">
 
 ### EPG window
