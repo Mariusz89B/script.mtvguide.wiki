@@ -13,7 +13,7 @@ Information about main add-on tasks.
 Choose a channel number.
 <br>
 
-<img src="http://mods-kodi.pl/users/26246688/images/screenshot00004.png" width="640" height="360">
+<img src="http://mods-kodi.pl/users/26246688/images/screenshot00004.png" width="75%" height="75%">
 
 <img src="http://mods-kodi.pl/users/26246688/all/ch.png" width="640" height="360">
 
