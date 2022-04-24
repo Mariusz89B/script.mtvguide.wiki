@@ -129,6 +129,10 @@ Create a list of favorite programs that will be displayed in EPG.
 Add channel to list in EPG.
 <br>
 
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00007.png" width="640" height="360">
+
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00008.png" width="640" height="360">
+
 ### Remove added channel
 
 Remove added channel in EPG list.
