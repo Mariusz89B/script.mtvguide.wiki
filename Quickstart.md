@@ -13,6 +13,10 @@ Information about main add-on tasks.
 Choose a channel number.
 <br>
 
+<img src="http://mods-kodi.pl/users/26246688/images/screenshot00004.png" width="640" height="360">
+
+<img src="http://mods-kodi.pl/users/26246688/all/ch.png" width="640" height="360">
+
 ### Programme information
 
 *`(Shortcut key [ I ] or [ INFO ])`*
@@ -39,6 +43,10 @@ Enables reminder notifications when the program is about to start. Reminders can
 Enables recording or downloading of the selected program.
 <br>
 
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00009.png" width="640" height="360">
+
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00010.png" width="640" height="360">
+
 ### Recordings
 
 Opens the saved recording location.
@@ -48,6 +56,8 @@ Opens the saved recording location.
 
 Edit the order and visibility of channels.
 <br>
+
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00011.png" width="640" height="360">
 
 ### Add channel to group
 
