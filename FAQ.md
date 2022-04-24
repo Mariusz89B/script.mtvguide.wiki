@@ -58,7 +58,7 @@ Enable navigation panel for mouse or touch in settings tab.
 
 ### Other issues
 
-In the database tab select upload kodi log, the log will be sent to a external server and an individual url link will be given. Please provide the given url link to the mods-kodi administration to get help along with an error/bug in m-TVGuide.<br><br>
+In the debug tab select upload kodi log, the log will be sent to a external server and an individual url link will be given. Please provide the given url link to the mods-kodi administration to get help along with an error/bug in m-TVGuide.<br><br>
 
 ## Support
 
