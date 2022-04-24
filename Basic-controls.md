@@ -5,7 +5,7 @@ Default keyboard and remote commands.
 
 <img src="http://mods-kodi.pl/users/26246688/all/mtvguide_controls_2_1.png" width="640" height="640">
 
-<img src="https://i.imgur.com/3fDK0A1.png" width="640" height="640">
+<img src="https://i.imgur.com/sOjgGyr.png" width="640" height="640">
 
 ### EPG window
 
