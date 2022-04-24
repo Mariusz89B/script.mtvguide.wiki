@@ -83,10 +83,20 @@ Add selected channel to your created favorite group.
 Listings views can be brought up by channel list, now, next, reminders, recordings and search engine.
 <br>
 
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00012.png" width="640" height="360">
+
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00013.png" width="640" height="360">
+
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00014.png" width="640" height="360">
+
 ### Options
 
 Opens side menu.
 <br>
+
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00005.png" width="640" height="360">
+
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00006.png" width="640" height="360">
 
 ### Settings
 
