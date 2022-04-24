@@ -41,7 +41,7 @@ This usually means that the url link to EPG is incorrect, please make sure you p
 
 ### Password for adult channels 
 
-The password for adult channels is:
+The password for adult channels:
 <br>
 `Mods`
 <br>
