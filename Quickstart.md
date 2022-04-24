@@ -24,6 +24,10 @@ Choose a channel number.
 Information from EPG about the selected program.
 <br>
 
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00006_1.png" width="640" height="360">
+
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00007_1.png" width="640" height="360">
+
 ### Extended information
 
 *`(Shortcut key [ I ] or [ INFO ])`*
@@ -165,3 +169,5 @@ Information from EPG about the selected program.<br><br>
 *`(Context menu - Options - Getting started)`*
 
 Here you will find more information about the m-TVGuide settings.
+
+<img src="http://mods-kodi.pl/users/26246688/all/screenshot00008_1.png" width="640" height="360">
