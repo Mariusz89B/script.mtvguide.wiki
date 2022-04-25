@@ -2,7 +2,7 @@
 ## Repository
 
 Our repository with official releases available for download on following link:
-<br>[Click here to download mods-kodi repository](https://github.com/Mariusz89B/mods-kodi/raw/master/repository.mods-kodi/repository.mods-kodi-1.0.1.zip)
+<br>[Click here to download mods-kodi repository](https://github.com/Mariusz89B/mods-kodi/raw/master/repository.mods-kodi/repository.mods-kodi-1.0.2.zip)
 
 ## Installation
 To install the repository, you must manually download and install the repository addon.
