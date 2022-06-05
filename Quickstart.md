@@ -125,12 +125,12 @@ Exit the m-TVGuide addon.<br><br>
 
 ### Add favorite group
 
-Create a list of favorite programs that will be displayed in EPG.
+Create a group of favorite programs that will be displayed in EPG. While pressing the context button on the group itself you will be able to edit group settings, with adding or removing channels from the group.
 <br>
 
 ### Add channel
 
-Add channel to list in EPG.
+Manually assing a channel to list in EPG.
 <br>
 
 <img src="http://mods-kodi.pl/users/26246688/all/screenshot00007.png" width="75%" height="75%">
@@ -139,7 +139,7 @@ Add channel to list in EPG.
 
 ### Remove added channel
 
-Remove added channel in EPG list.
+Remove manually assigned channel in EPG list.
 <br>
 <br>
 
