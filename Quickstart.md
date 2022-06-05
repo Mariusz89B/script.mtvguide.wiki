@@ -143,7 +143,7 @@ Manually assing a channel in the to list in EPG, that is either not existing or 
 
 ### Remove added channel
 
-Remove manually assigned channel in EPG list.
+Remove manually assigned channels in EPG list.
 <br>
 <br>
 
