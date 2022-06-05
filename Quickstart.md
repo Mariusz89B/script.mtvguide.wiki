@@ -134,7 +134,7 @@ Create a group of favorite programs that will be displayed in EPG. While pressin
 
 ### Add channel
 
-Manually assing a channel to list in EPG.
+Manually assing a channel in the to list in EPG, that is either not existing or stream not recognized by the add-on.
 <br>
 
 <img src="http://mods-kodi.pl/users/26246688/all/screenshot00007.png" width="75%" height="75%">
