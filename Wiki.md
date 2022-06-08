@@ -118,7 +118,7 @@ Select where to find the XMLTV resource. The options are: `[File path]` - A path
 
 *`(Select)`*
 
-Provide EPG `[File path]` or `[Urlpath]` and select a region. If selected region a basemap will be loaded with regex mapping for the predefined group, and a fixed category will be shown in EPG. Else predefined grouping will be disabled.
+Provide XMLTV EPG `[File path]` or `[Urlpath]` and select a region. If selected region a basemap will be loaded with regex mapping for the predefined group, and a fixed category will be shown in EPG. Else predefined grouping will be disabled.
 
 <br><br>
 
