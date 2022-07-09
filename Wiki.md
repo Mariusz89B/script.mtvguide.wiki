@@ -181,7 +181,7 @@ More extended information is being ruled out for faster loading times.
 
 *`(Enabled, Disabled)`*
 
-Refresh the time table periodically to actual program.
+Refresh the time table periodically with new streams.
 <br>
 
 ### Show channel logos `[show_logo]`
