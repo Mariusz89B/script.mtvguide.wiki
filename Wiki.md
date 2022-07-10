@@ -546,14 +546,14 @@ Import backuped add-on settings.
 If enabled database Write-Ahead Logging (WAL) will be used to increase write performance. Be aware that it reduces the data consistency guarantees in case of hardware failure.
 <br>
 
-### Delete custom streams `[RunScript($CWD/cleardb.py, clearCustom)]`
+### Reset custom streams `[RunScript($CWD/cleardb.py, clearCustom)]`
 
 Delete all streams that have been manually assigned.
 <br>
 
-### Clear database `[RunScript($CWD/cleardb.py, clearAll)]`
+### Reset database `[RunScript($CWD/cleardb.py, clearAll)]`
 
-Resetting the database will cause losing all settings, might be helpful in case of data have become corrupted.
+Resetting the database will cause losing all saved content such as channel order, custom channels and planned reminders or recordings. This option might be helpful in case of data have become corrupted.
 <br>
 
 ### Delete database file `[RunScript($CWD/cleardb.py, deleteDbFile)]`
