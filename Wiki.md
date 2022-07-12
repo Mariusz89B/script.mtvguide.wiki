@@ -406,14 +406,14 @@ Select the number of tries to reconnect broken stream.
 
 *`(ms)`*
 
-Waiting time for stream to reconnect if first stream is broken in milliseconds.
+Waiting time for stream to reconnect if first stream is broken _`(milliseconds)`_.
 <br>
 
 ### Max stream startup time `[max_wait_for_playback]`
 
 *`(sec)`*
 
-Maximum waiting time for stream to connect in seconds.
+Maximum waiting time for stream to connect _`(seconds)`_.
 <br>
 
 ### Stop playback using navi back button `[navi_back_stop_play]`
