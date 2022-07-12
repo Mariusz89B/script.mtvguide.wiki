@@ -48,14 +48,14 @@ M3U resource capable of playing video content.<br><br>
 Enter a display name for M3U resource.
 <br>
 
-### Save playlist to local drive `[playlist_refr]`
+### Cache playlist to local drive `[playlist_refr]`
 
 *`(Enabled, Disabled)`*
 
 Cache playlist to local drive for faster loading time.
 <br>
 
-### Update playlist (days) `[playlist_refr_days]`
+### Playlist cache update (days) `[playlist_refr_days]`
 
 Adjust interval time for playlist update.
 <br> 
