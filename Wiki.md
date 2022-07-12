@@ -393,7 +393,8 @@ Selected maximum time to startup service before disconnecting _`(seconds)`_.
 
 ### Reconnect broken stream `[reconnect_stream]`
 
-*`(Enabled, Disabled)`*<br>
+*`(Enabled, Disabled)`*
+
 If enabled this setting will try to reconnect a broken stream.
 <br>
 
