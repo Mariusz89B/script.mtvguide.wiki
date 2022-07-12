@@ -57,7 +57,7 @@ Cache playlist to local drive for faster loading time.
 
 ### Playlist cache update (days) `[playlist_refr_days]`
 
-Adjust interval time for playlist update.
+Adjust interval time for playlist cache update.
 <br> 
 
 ### Source `[playlist_source]`
@@ -388,7 +388,7 @@ Select exit type for the add-on.<br><br>
 
 *`(sec)`* 
 
-Selected time to startup stream service in seconds.
+Selected maximum time to startup service before disconnecting (seconds).
 <br>
 
 ### Reconnect broken stream `[reconnect_stream]`
