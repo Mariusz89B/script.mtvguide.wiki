@@ -93,12 +93,14 @@ Add a User-Agent request header to change the default network peer identifier to
 ### Stop playback while switching stream `[playlist_stop_when_starting]`
 
 *`(Enabled, Disabled)`*
+
 Stop playback while switching stream.
 <br>
 
 ### Prefer HD stream `[playlist_high_prio_hd]`
 
 *`(Enabled, Disabled)`*
+
 Prefer the highest playback quality.
 <br>
 
