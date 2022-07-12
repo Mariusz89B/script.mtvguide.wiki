@@ -424,7 +424,6 @@ Maximum waiting time for stream to connect _`(seconds)`_.
 If enabled when a back button is pressed this will stop the playback and return to main screen, else it will work as a picture in picture function.<br><br>
 
 ## Fullscreen window size animation
-<br>
 
 ### Enable fullscreen window size animation `[start_video_minimalized]`
 
