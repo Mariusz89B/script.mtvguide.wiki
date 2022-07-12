@@ -388,7 +388,7 @@ Select exit type for the add-on.<br><br>
 
 *`(sec)`* 
 
-Selected maximum time to startup service before disconnecting `_(seconds)_`.
+Selected maximum time to startup service before disconnecting _`(seconds)`_.
 <br>
 
 ### Reconnect broken stream `[reconnect_stream]`
