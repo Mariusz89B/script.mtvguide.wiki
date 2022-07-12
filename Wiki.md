@@ -308,7 +308,7 @@ Start playing selected channel by number.
 
 *`(min)`* 
 
-Adjust timebar offset.
+Adjust timebar offset _`(minutes)`_.
 <br>
 
 ### Show service notification `[service_notifications_enabled]`
@@ -336,7 +336,7 @@ This setting makes add-on stop any playback if it exceeds a given playback time.
 
 *`(min)`* 
 
-Put add-on to sleep after selected time in minutes.
+Put add-on to sleep after selected time _`(minutes)`_.
 <br>
 
 ### Timeout action `[sleep__action]`
