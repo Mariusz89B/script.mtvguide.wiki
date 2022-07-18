@@ -571,7 +571,7 @@ Permanently delete all add-on settings.<br><br>
 
 ### Install recording applications `[download_record_app]`
 
-Install necessary applications in order to record playback.
+Install necessary applications in order to record playback and/or download catchup programmes.
 <br>
 
 ### Record destination `[record_folder]`
