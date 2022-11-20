@@ -107,6 +107,11 @@ Opens side menu.
 Addon settings.
 <br>
 
+### Reinitialize guide
+
+Download and reload EPG guide.
+<br>
+
 ### Favourites
 
 Play favorite channels from other addons.
