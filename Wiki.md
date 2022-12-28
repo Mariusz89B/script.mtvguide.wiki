@@ -263,7 +263,7 @@ Show video on demand content.
 
 Select timezone type. The options are: `[Auto timezone]` - Automatically adjusts timezone to value provided in EPG file, `[Adjust local time]` - Adjust parsed EPG date to local timezone, `[Manually adjust timezone]` - Manually set timezone value.
 
-[Definition](https://github.com/Mariusz89B/script.mtvguide/issues/24#issuecomment-1365769615)
+[Definition of timezone settings](https://github.com/Mariusz89B/script.mtvguide/issues/24#issuecomment-1365769615)
 <br><br>
 
 ## Settings
