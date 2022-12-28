@@ -153,7 +153,7 @@ How often the add-on will try to update the XMLTV EPG file.
 
 ### EPG list sorting `[channel_filter_sort]`
 
-Set order for channel sorting. The options are: `[Default]` - Order channel list by the XMLTV file,<br>`[Sort list alphabetically]` - Sort channel list from A-Z, `[Sort group by category]` - Sort channel list in favorite groups by the order in categories.ini file.
+Set order for channel sorting. The options are: `[Default]` - Sort channel list by the order in XMLTV file, `[Sort list alphabetically]` - Sort channel list from A-Z, `[Sort group by category]` - Sort channel list in favorite groups by the order in categories.ini file.
 <br>
 
 ### Enable detection of alternative channel names `[epg_display_name]`
