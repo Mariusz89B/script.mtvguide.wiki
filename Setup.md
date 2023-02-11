@@ -148,7 +148,7 @@ Disabling channels in pre-defined groups might vastly increase startup loading t
 https://github.com/Mariusz89B/script.mtvguide/wiki/Wiki#enable-only-channels-in-pre-defined-groups-show_group_channels
 
 #### Add channels without EPG
-m-TVGuide is built to only support channels that have a EPG assigned to a channel by default, but there is a possibility to manually assign channels to the EPG list if an EPG is not provided, you can this by using the add channel setting, for more information please see link below.
+m-TVGuide is built to only support channels that have a EPG assigned to a channel by default, but there is a possibility to manually assign channels to the EPG list if an EPG is not available, you can this by using the add channel setting, for more information please see link below.
 https://github.com/Mariusz89B/script.mtvguide/wiki/Quickstart#add-channel
 
 ### Basemap
