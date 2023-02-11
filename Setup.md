@@ -119,6 +119,10 @@ For the automatic country code replacement, the add-on scans throughout the stri
 
 If remove all definitions is selected, it will clear all definitions and country codes in string, eg. TV, HD, 4K, PL, POL ect.
 
+It is also possible to append a country code or definition to the string by using the append setting.
+
+https://github.com/Mariusz89B/script.mtvguide/wiki/Wiki#append-fixed-country-code-append_country_code
+
 eg.
 
 Before appending:
