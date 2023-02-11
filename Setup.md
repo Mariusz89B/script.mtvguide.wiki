@@ -161,7 +161,7 @@ Playlist channel names can also be matched using a basemap regex. A playlist cha
 
 Basemap "channel id" are splited with ", " to output multiple channel ids.
 
-The basemap file is located in the m-TVGuide directory:
+The basemap file is located in the m-TVGuide directory:<br>
 `\script.mtvguide\resources\basemap.xml`
 
 ## Conclusion
