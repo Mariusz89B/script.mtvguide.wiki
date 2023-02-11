@@ -110,7 +110,7 @@ For the automatic country code replacement, the add-on scans throughout the stri
 
 #### Replace country code patterns
 
-* Default - Adjusting only quality definition
+* Default - Adjusting only quality definition (eg. PL HD will become HD PL)
 * Alpha-2 [CC] - PL
 * Alpha-3 [CCC] - POL
 * ccTLD [.cc] - .pl
