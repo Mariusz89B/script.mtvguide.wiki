@@ -700,9 +700,10 @@ A query format string *`(provider dependent)`* allowing timestamp information to
 
 A number of days into the past in which it is possible to catchup on a programme. Auto mode will read the 'catchup=' tag in M3U list.<br>
 
-### Adjust starttime (hours) `[archive_timezone_adjust]`
+### Adjust starttime `[archive_timezone_adjust]`
+*`(hours)`*
 
-Offset setting adjusts start time for catchup, *`in hours`*. This option can be helpful if the viewers timezone is different from the programs original broadcast timezone.
+Offset setting adjusts start time for catchup, in hours. This option can be helpful if the viewers timezone is different from the programs original broadcast timezone.
 <br><br>
 
 ## Catchup window manual mode
