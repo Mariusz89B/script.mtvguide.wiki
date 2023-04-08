@@ -702,7 +702,7 @@ A number of days into the past in which it is possible to catchup on a programme
 
 ### Adjust starttime (hours) `[archive_timezone_adjust]`
 
-Offset setting adjusts start time for catchup, *`in hours`. This option can be helpful if the viewers timezone is different from the programs original broadcast timezone.
+Offset setting adjusts start time for catchup, *`in hours`*. This option can be helpful if the viewers timezone is different from the programs original broadcast timezone.
 <br><br>
 
 ## Catchup window manual mode
